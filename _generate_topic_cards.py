@@ -172,7 +172,7 @@ TOPICS = {
     "healthcare-data-security": [
         dict(slug="health-data-interoperability-patient-records",
              thumbnail_url="https://i.ytimg.com/vi/L2FOqRIDte0/maxresdefault.jpg",
-             card_title="The Patient Should Not Be the Integration Layer",
+             card_title="Health Data Interoperability: The Patient Is Not the Integration Layer",
              card_desc="Jay Sunchu and Tristen Brady of Connect4Patients on health data interoperability, patient health records, and AI that assists while people approve.",
              ep_label="Season 2, Episode 6"),
         dict(slug="health-data-bias-trustworthy-ai",
