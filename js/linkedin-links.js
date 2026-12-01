@@ -1,6 +1,8 @@
 // LinkedIn profile links for Signal Room Podcast guests
 (function() {
     var linkedInUrls = {
+        'Jay Sunchu': 'https://www.linkedin.com/in/jsunchu/',
+        'Tristen Brady': 'https://www.linkedin.com/in/tristen-brady-11846b158/',
         'Dr. Harvey Castro': 'https://www.linkedin.com/in/harveycastromd',
         'Andy Moye': 'https://www.linkedin.com/in/andymoye',
         'Dr. Latha Karthigaa': 'https://www.linkedin.com/in/lathakarthigaa/',
