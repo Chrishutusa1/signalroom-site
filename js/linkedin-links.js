@@ -16,7 +16,7 @@
         'Michael Johns': 'https://www.linkedin.com/in/michaeljohns3',
         'Dr. Declan Kelly': 'https://www.linkedin.com/in/declan-kelly-484bb7187',
         'Declan Kelly': 'https://www.linkedin.com/in/declan-kelly-484bb7187',
-        'Tomer & Erez Lankri': 'https://www.linkedin.com/in/lankrierez',
+        'Tomer & Erez Lankri': [['Tomer Lankri', 'https://www.linkedin.com/in/tomer-lankri'], ['Erez Lankri', 'https://www.linkedin.com/in/lankrierez']],
         'Lisa Marceau': 'https://www.linkedin.com/in/lisamarceau',
         'Dr. Angela C. Meyers': 'https://www.linkedin.com/in/drangelacmeyers',
         'Dr. Bharat Tewarie': 'https://www.linkedin.com/in/bharattewarie',
@@ -76,21 +76,27 @@
         var name = nameEl.textContent.trim();
         var url = lookupName(name);
         if (!url) return;
+        // A joint card maps to a list of [person, url] pairs: one icon per person
+        var people = Array.isArray(url) ? url : [[name, url]];
 
         var wrapper = document.createElement('div');
         wrapper.className = 'guest-card-wrapper';
         card.parentNode.insertBefore(wrapper, card);
         wrapper.appendChild(card);
 
-        var link = document.createElement('a');
-        link.href = url;
-        link.className = 'guest-linkedin';
-        link.target = '_blank';
-        link.rel = 'noopener';
-        link.title = 'View ' + name + ' on LinkedIn';
-        link.innerHTML = linkedInSvg;
-        link.addEventListener('click', function(e) { e.stopPropagation(); });
-        wrapper.appendChild(link);
+        people.forEach(function(person, i) {
+            var link = document.createElement('a');
+            link.href = person[1];
+            link.className = 'guest-linkedin';
+            link.target = '_blank';
+            link.rel = 'noopener';
+            link.title = 'View ' + person[0] + ' on LinkedIn';
+            link.setAttribute('aria-label', 'View ' + person[0] + ' on LinkedIn');
+            link.innerHTML = linkedInSvg;
+            if (i > 0) link.style.right = (10 + 34 * i) + 'px';
+            link.addEventListener('click', function(e) { e.stopPropagation(); });
+            wrapper.appendChild(link);
+        });
     });
 
     // Handle sidebar guest on episode pages
@@ -99,7 +105,7 @@
         if (!nameEl) return;
         var name = nameEl.textContent.trim();
         var url = lookupName(name);
-        if (!url) return;
+        if (!url || Array.isArray(url)) return;
 
         var link = document.createElement('a');
         link.href = url;
