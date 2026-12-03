@@ -164,7 +164,7 @@ https://main--signalroom.netlify.app/*    https://signalroompodcast.com/:splat  
 /Articles/hospital-of-the-future-ai-native.html   /articles/hospital-of-the-future-ai-native   301!
 
 # Repo docs: keep out of the served site (publish=".", so root files are public).
-# Force flag required — the files exist in the deploy and would shadow a plain rule.
+# Force flag required â€” the files exist in the deploy and would shadow a plain rule.
 /PROJECT.md    /404.html    404!
 /GAPS.md       /404.html    404!
 /CLAUDE.md     /404.html    404!
@@ -281,7 +281,7 @@ https://main--signalroom.netlify.app/*    https://signalroompodcast.com/:splat  
 # not at a sameAs: beehiiv self-canonicals and consolidates nothing back.
 /newsletter                                                  https://hutchinsdatastrategy.com/the-ai-health-pulse         301!
 
-# Marketing/production source assets — kept in the repo, blocked from the public site
+# Marketing/production source assets â€” kept in the repo, blocked from the public site
 /episode-assets/*    /404.html    404!
 
 # /watch consolidation -> /episodes (Phase 2)
@@ -404,3 +404,4 @@ https://main--signalroom.netlify.app/*    https://signalroompodcast.com/:splat  
 /episodes/shadow-ai-in-healthcare.html  /episodes/shadow-ai-in-healthcare  301!
 /start-a-podcast.html  /start-a-podcast  301!
 /sponsor.html  /sponsor  301!
+/episodes/telemedicine-ai-healthcare.html  /episodes/telemedicine-ai-healthcare  301!
