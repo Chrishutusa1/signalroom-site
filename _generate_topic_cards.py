@@ -121,6 +121,11 @@ TOPICS = {
     ],
 
     "clinical-ai-patient-care": [
+        dict(slug="telemedicine-ai-healthcare",
+             thumbnail_url="https://i.ytimg.com/vi/_VLg9F5ZJY4/maxresdefault.jpg",
+             card_title="Telemedicine and AI in Healthcare: Faster Care at What Cost?",
+             card_desc="Dr. Laura Purdy of Exilara on prescription-first workflows, follow-through after tests, care without judgment and AI that supports clinicians.",
+             ep_label="Season 2, Episode 8"),
         dict(slug="ai-emergency-medicine",
              thumbnail_url="https://i.ytimg.com/vi/U7FqhfE6XR0/maxresdefault.jpg",
              card_title="AI in Emergency Medicine: Does AI Make a Better Doctor?",
