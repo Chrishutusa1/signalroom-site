@@ -208,6 +208,11 @@ TOPICS = {
     ],
 
     "ai-ethics-governance": [
+        dict(slug="shadow-ai-in-healthcare",
+             thumbnail_url="https://i.ytimg.com/vi/RLjGMJWZ1bs/maxresdefault.jpg",
+             card_title="Shadow AI in Healthcare: What Drives AI Underground?",
+             card_desc="Boris Berenberg of z0.ai on why staff use AI outside approved tools, human approval gates, AI disclosure and ranking use cases by risk.",
+             ep_label="Season 2, Episode 7"),
         dict(slug="ai-governance-in-practice",
              thumbnail_url="https://i.ytimg.com/vi/llblE46JRww/maxresdefault.jpg",
              card_title="AI Governance in Practice: Who Is Governing Your AI?",
