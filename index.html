@@ -937,6 +937,47 @@
     </div>
   </section>
 
+  <!-- Coached Podcast Pilot -->
+  <section class="section" id="coached-pilot" aria-labelledby="coached-pilot-title" style="background:#12121F;color:#ffffff;">
+    <style>
+      #pilot-thanks{display:none}
+      #pilot-thanks:target{display:block}
+      .pilot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;align-items:center}
+      .pilot-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0.75rem;margin-top:1.25rem}
+      .pilot-card{border:1px solid #3A3560;border-radius:14px;padding:1rem;background:#1B1A2E;text-align:center}
+      .pilot-form input{width:100%;box-sizing:border-box;padding:0.75rem;border-radius:10px;border:1px solid #3A3560;background:#1B1A2E;color:#fff;font-size:1rem}
+    </style>
+    <div class="container">
+      <div class="pilot-grid">
+        <div>
+          <img src="/assets/be-a-guest/coached-pilot-studio-836.webp" srcset="/assets/be-a-guest/coached-pilot-studio-836.webp 836w, /assets/be-a-guest/coached-pilot-studio-1280.webp 1280w" sizes="(max-width: 700px) 100vw, 560px" width="1280" height="720" loading="lazy" alt="Chris Hutchins coaching a remote podcast session from his studio" style="width:100%;height:auto;border-radius:16px;display:block;">
+        </div>
+        <div>
+          <span class="section-label" style="color:#00B894;">Coached Podcast Pilot &middot; $299</span>
+          <h2 id="coached-pilot-title" style="color:#ffffff;margin-top:0.5rem;">Make your first episode with a coach beside you.</h2>
+          <p style="color:#D0CBD6;">Two private sessions in a working Riverside studio. You leave with a finished pilot, honest feedback on your hosting, and a clear read on whether a show is right for you.</p>
+          <div class="pilot-cards">
+            <div class="pilot-card"><strong style="font-size:1.5rem;">2</strong><div style="color:#A29BFE;font-weight:700;">Coaching sessions</div><div style="color:#B4AEC2;font-size:0.85rem;">30 minutes to shape the show, 45 to record it</div></div>
+            <div class="pilot-card"><strong style="font-size:1.5rem;">1</strong><div style="color:#A29BFE;font-weight:700;">Finished pilot</div><div style="color:#B4AEC2;font-size:0.85rem;">10 to 15 minutes, edited video and audio, plus a teaser</div></div>
+            <div class="pilot-card"><strong style="font-size:1.5rem;">$299</strong><div style="color:#A29BFE;font-weight:700;">One time</div><div style="color:#B4AEC2;font-size:0.85rem;">No ongoing commitment, and the files are yours to keep</div></div>
+          </div>
+          <details style="margin-top:1.5rem;">
+            <summary class="btn btn-primary" style="cursor:pointer;list-style:none;display:inline-block;">Book your pilot</summary>
+            <form class="pilot-form" name="coached-pilot" method="POST" action="/?pilot=requested#pilot-thanks" data-netlify="true" netlify-honeypot="bot-field" style="display:grid;gap:0.75rem;margin-top:1rem;max-width:420px;">
+              <input type="hidden" name="form-name" value="coached-pilot">
+              <p hidden><label>Leave this empty <input name="bot-field"></label></p>
+              <label style="color:#D0CBD6;">Name <input type="text" name="name" autocomplete="name" required></label>
+              <label style="color:#D0CBD6;">Email <input type="email" name="email" autocomplete="email" required></label>
+              <button type="submit" class="btn btn-primary">Send my request</button>
+              <p style="color:#B4AEC2;font-size:0.85rem;margin:0;">We will email you to schedule your two sessions.</p>
+            </form>
+          </details>
+          <p id="pilot-thanks" role="status" style="margin-top:1rem;color:#00B894;font-weight:700;">Thank you. Your request is in, and we will email you shortly to schedule your sessions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- For Teams / For Organizations -->
   <section class="section section-alt" id="for-teams">
     <div class="container">

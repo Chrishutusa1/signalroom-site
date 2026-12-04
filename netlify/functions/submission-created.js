@@ -185,6 +185,23 @@ exports.handler = async (event) => {
     });
     return response.ok ? {statusCode:200,body:"Sponsor inquiry notification sent."} : {statusCode:502,body:"Sponsor inquiry saved; notification failed."};
   }
+  if (formName === "coached-pilot") {
+    // Coached Podcast Pilot booking request: notify Chris so he can email the person to schedule.
+    // Always 200: the submission stays in Netlify Forms either way.
+    if (data["bot-field"] || !looksLikeEmail(data.email)) return { statusCode: 200, body: "Ignored invalid pilot request." };
+    const apiKey = process.env.RESEND_API_KEY;
+    const from = process.env.AUTOREPLY_FROM;
+    const to = (process.env.PILOT_NOTIFY_TO || process.env.LEAD_NOTIFY_TO || "").split(",").map(s => s.trim()).filter(Boolean);
+    if (!apiKey || !from || !to.length) return { statusCode: 200, body: "Pilot request saved in Netlify; notification configuration missing." };
+    try {
+      await fetch("https://api.resend.com/emails", {
+        method: "POST",
+        headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json", "Idempotency-Key": `pilot-${submission.id || event.headers?.["x-nf-event-id"] || require("node:crypto").createHash("sha256").update(event.body).digest("hex")}` },
+        body: JSON.stringify({from, to, reply_to: clip(data.email, 254), subject: "New Coached Podcast Pilot request", text: `Name: ${clip(data.name,160)}\nEmail: ${clip(data.email,254)}\n\nReply to this email to schedule their two pilot sessions.\n\nSaved in Netlify Forms: coached-pilot.`})
+      });
+    } catch (e) {}
+    return { statusCode: 200, body: "Pilot request handled." };
+  }
   if (formName !== "guest-application") {
     return { statusCode: 200, body: "Ignored non-guest-application form." };
   }
