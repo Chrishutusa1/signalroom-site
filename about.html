@@ -134,16 +134,57 @@
     </nav>
 
     <!-- Main Content -->
-    <main id="main-content">
+    <main id="main-content" class="ab-page">
         <!-- Hero Section -->
-        <section class="hero">
+        <style>
+          .ab-hero{position:relative;overflow:hidden;background:#2F0650;color:#fff;padding:5rem 0 4.5rem}
+          .ab-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 55% 80% at 80% 40%,rgba(162,155,254,.35),transparent 70%),radial-gradient(ellipse 40% 60% at 10% 110%,rgba(108,92,231,.35),transparent 70%)}
+          .ab-hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(208,203,214,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(208,203,214,.06) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 60%);mask-image:linear-gradient(90deg,transparent,#000 60%)}
+          .ab-hero .container{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:center}
+          .ab-hero .hero-tagline{color:#D0CBD6}
+          .ab-hero h1{color:#fff;font-size:clamp(2.4rem,1.6rem + 3vw,3.8rem);line-height:1.05;margin:.5rem 0 1rem}
+          .ab-hero h1 span{background:linear-gradient(90deg,#E8E4EC,#A29BFE);-webkit-background-clip:text;background-clip:text;color:transparent}
+          .ab-hero .hero-desc{color:#E8E4EC;font-size:1.2rem;max-width:34ch}
+          .ab-hero .ab-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+          .ab-hero .btn-outline{color:#fff;border-color:#A29BFE}
+          .ab-signal{position:relative;aspect-ratio:1;max-width:380px;justify-self:center;width:100%;display:grid;place-items:center}
+          .ab-signal img{width:46%;height:auto;position:relative;z-index:2;filter:drop-shadow(0 8px 30px rgba(0,0,0,.35))}
+          .ab-ring{position:absolute;inset:0;margin:auto;width:46%;height:46%;border:2px solid rgba(162,155,254,.7);border-radius:50%;animation:abPulse 4.5s ease-out infinite;opacity:0}
+          .ab-ring:nth-child(2){animation-delay:1.5s}.ab-ring:nth-child(3){animation-delay:3s}
+          @keyframes abPulse{0%{transform:scale(1);opacity:.85}100%{transform:scale(2.15);opacity:0}}
+          @media (prefers-reduced-motion:reduce){.ab-ring{animation:none;opacity:.35}.ab-ring:nth-child(2){transform:scale(1.5)}.ab-ring:nth-child(3){transform:scale(2)}}
+          @media (max-width:860px){.ab-hero .container{grid-template-columns:1fr;text-align:center}.ab-hero .hero-desc{margin:0 auto}.ab-hero .ab-cta{justify-content:center}.ab-signal{max-width:260px}}
+          .ab-page h2{color:#2F0650}
+          .ab-page .section-header h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;margin:.75rem auto 0;background:linear-gradient(90deg,#6C5CE7,#A29BFE)}
+          .ab-quote{font-size:clamp(1.4rem,1rem + 1.6vw,2rem);font-weight:800;line-height:1.25;text-align:center;margin:0 auto 1.5rem;max-width:22ch;background:linear-gradient(90deg,#4A3D8F,#6C5CE7);-webkit-background-clip:text;background-clip:text;color:transparent}
+          .ab-themes{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:980px;margin:0 auto 2rem}
+          .ab-theme{background:#fff;border:1px solid #D0CBD6;border-radius:14px;padding:1.25rem;display:flex;gap:.9rem;align-items:flex-start;transition:transform .2s,box-shadow .2s}
+          .ab-theme:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(47,6,80,.12)}
+          .ab-theme svg{flex:0 0 40px;width:40px;height:40px;padding:8px;border-radius:10px;background:#2F0650;color:#A29BFE}
+          .ab-theme strong{display:block;color:#2F0650;font-size:1rem;line-height:1.3}
+          @media (max-width:860px){.ab-themes{grid-template-columns:1fr 1fr}}@media (max-width:520px){.ab-themes{grid-template-columns:1fr}}
+          .ab-watch{background:linear-gradient(180deg,#F4F1F7,#E8E4EC)}
+          .ab-watch h2{color:#2F0650}
+          .ab-watch .container{display:grid;grid-template-columns:1fr 1.3fr;gap:2.5rem;align-items:center}
+          .ab-watch p{color:#4A3D8F}
+          .ab-watch a.ab-yt{color:#6C5CE7;font-weight:600}
+          @media (max-width:860px){.ab-watch .container{grid-template-columns:1fr}}
+          .ab-page .stats-section{background:#2F0650}
+        </style>
+        <section class="ab-hero">
             <div class="container">
-                <div class="hero-inner">
-                    <div class="hero-content">
-                        <div class="hero-tagline">About</div>
-                        <h1>About The Signal Room</h1>
-                        <p class="hero-desc">Leadership, ethics, and innovation, amplified</p>
+                <div class="hero-content">
+                    <div class="hero-tagline">About</div>
+                    <h1>About <span>The Signal Room</span></h1>
+                    <p class="hero-desc">Leadership, ethics, and innovation, amplified</p>
+                    <div class="ab-cta">
+                        <a href="/episodes" class="btn btn-primary">Watch the episodes</a>
+                        <a href="/be-a-guest" class="btn btn-outline">Be a Guest</a>
                     </div>
+                </div>
+                <div class="ab-signal" aria-hidden="true">
+                    <span class="ab-ring"></span><span class="ab-ring"></span><span class="ab-ring"></span>
+                    <img src="assets/logos/sr-watermark-white.png" alt="" width="836" height="786">
                 </div>
             </div>
         </section>
@@ -154,6 +195,7 @@
                 <div class="section-header">
                     <h2>Our Mission</h2>
                 </div>
+                <p class="ab-quote">Leadership, ethics, and innovation, amplified.</p>
                 <div style="max-width: 700px; margin: 0 auto;">
                     <p>The Signal Room is a communications platform and podcast guided by the mission: <strong>Leadership, ethics, and innovation, amplified.</strong></p>
                     <p>It's where the conversations happen that don't fit into a conference keynote or a consulting engagement. Real leaders talking about real problems. We explore the decisions, challenges, and insights that shape healthcare AI, data strategy, and organizational transformation.</p>
@@ -167,11 +209,33 @@
                 <div class="section-header">
                     <h2>What The Signal Room Covers</h2>
                 </div>
+                <div class="ab-themes"><div class="ab-theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><strong>AI governance and responsible adoption</strong></div><div class="ab-theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/></svg><strong>Clinical AI implementation and patient trust</strong></div><div class="ab-theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg><strong>Data quality and infrastructure</strong></div><div class="ab-theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><strong>Cybersecurity and data protection</strong></div><div class="ab-theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 20c0-2.5 1-4 3-4.5"/></svg><strong>Leadership behaviors that make AI stick</strong></div><div class="ab-theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="m5 7-3 7a3 3 0 0 0 6 0L5 7Z"/><path d="m19 7-3 7a3 3 0 0 0 6 0l-3-7Z"/></svg><strong>Ethics of AI in care delivery</strong></div></div>
                 <div style="max-width: 700px; margin: 0 auto;">
                     <p>The Signal Room explores the intersection of artificial intelligence, data strategy, and healthcare operations through conversations with executives, clinicians, data leaders, and AI practitioners. Topics span the full landscape of healthcare AI adoption, from boardroom strategy to bedside implementation.</p>
                     <p>Recurring themes include healthcare AI governance and responsible adoption frameworks, clinical AI implementation and patient trust, data quality and infrastructure as prerequisites for AI success, cybersecurity and data protection in healthcare environments, the leadership behaviors that determine whether AI initiatives survive first contact with organizational reality, and the ethical dimensions of deploying AI in care delivery settings where the stakes are measured in patient outcomes.</p>
                     <p>Guests on The Signal Room include chief data officers, chief medical officers, AI researchers, healthcare CISOs, clinical informaticists, and executives leading data-driven transformation at health systems, payers, pharmaceutical companies, and healthcare technology firms. Each conversation is grounded in operational experience rather than theoretical frameworks.</p>
                     <p style="margin-top:1rem;">Explore more: <a href="/podcasts-like-nejm-ai-grand-rounds">Podcasts Like NEJM AI Grand Rounds</a> and <a href="/best-healthcare-ai-podcast">Best Podcast on AI in Healthcare</a>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Watch a preview -->
+        <section class="section ab-watch" aria-labelledby="ab-watch-title">
+            <div class="container">
+                <div>
+                    <span class="section-label">Watch</span>
+                    <h2 id="ab-watch-title">Hear the show in under three minutes</h2>
+                    <p>Season 2 opens with a question every health system is facing: are doctors becoming too dependent on AI?</p>
+                    <p><a class="ab-yt" href="https://www.youtube.com/watch?v=OUcCGbN21kU" target="_blank" rel="noopener">Watch on YouTube</a> &middot; 2:35</p>
+                </div>
+                <div class="homepage-preview" style="position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:16px;background:#1A1A2E;box-shadow:0 20px 50px rgba(0,0,0,.35);">
+                    <a href="https://www.youtube.com/watch?v=OUcCGbN21kU" aria-label="Play Are Doctors Too Dependent on AI?" style="display:grid;place-items:center;width:100%;height:100%;color:#fff;">
+                        <img src="https://i.ytimg.com/vi/OUcCGbN21kU/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" style="grid-area:1/1;width:100%;height:100%;object-fit:cover;">
+                        <span aria-hidden="true" style="grid-area:1/1;z-index:1;padding:0.6rem 1rem;background:#2F0650;border:1px solid #fff;border-radius:0.5rem;">&#9654; Play preview</span>
+                    </a>
+                    <template>
+                        <iframe src="https://www.youtube-nocookie.com/embed/OUcCGbN21kU?autoplay=1&amp;rel=0&amp;playsinline=1&amp;enablejsapi=1" title="Are Doctors Too Dependent on AI?" width="640" height="360" style="display:block;width:100%;height:100%;border:0;" allow="autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </template>
                 </div>
             </div>
         </section>
@@ -359,5 +423,17 @@
     </script>
 <script src="/js/sponsor-inquiry.js?v=20261025" defer></script>
 <script src="/js/book-links.js?v=20261101" defer></script>
+<script>
+  document.querySelectorAll('.homepage-preview').forEach(function (preview) {
+    var link = preview.querySelector('a');
+    link.addEventListener('click', function (event) {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      var player = preview.querySelector('template').content.cloneNode(true);
+      preview.replaceChildren(player);
+      preview.querySelector('iframe').focus();
+    });
+  });
+</script>
 </body>
 </html>
