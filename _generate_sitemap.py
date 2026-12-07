@@ -65,6 +65,7 @@ PAGE_META = {
     "about":                                ("monthly", "0.7"),
     "be-a-guest":                           ("monthly", "0.6"),
     "start-a-podcast":                      ("monthly", "0.6"),
+    "sponsor":                              ("monthly", "0.6"),
     "best-healthcare-ai-podcast":           ("monthly", "0.8"),
     "clinical-ai-patient-care-podcast":     ("monthly", "0.8"),
     "episodes":                             ("weekly", "0.9"),
