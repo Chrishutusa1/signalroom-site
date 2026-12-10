@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="canonical" href="https://signalroompodcast.com/start-a-podcast">
-  <title>Start a Podcast: Coached Podcast Pilot | The Signal Room</title>
-  <meta name="description" content="Make your first podcast episode with a coach. Two private sessions with Chris Hutchins, a finished 10 to 15 minute pilot and a teaser clip. $299, one time.">
+  <title>Test-Drive Hosting Your Own Podcast | Coached Pilot | The Signal Room</title>
+  <meta name="description" content="Test-drive the host chair before you commit to a show. Two private sessions with Chris Hutchins, live coaching, and a finished 10–15 minute pilot episode. $299, no strings attached.">
   <link rel="icon" href="assets/logos/Signal_Room_Cover_FINAL_v2.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/logos/sr-square.png">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Start a Podcast: Coached Podcast Pilot | The Signal Room">
-  <meta property="og:description" content="Make your first podcast episode with a coach. Two private sessions with Chris Hutchins, a finished 10 to 15 minute pilot and a teaser clip. $299, one time.">
+  <meta property="og:title" content="Test-Drive Hosting Your Own Podcast | Coached Pilot">
+  <meta property="og:description" content="Sit in the host chair for one real episode. You pick the topic, ask the questions, get 1-on-1 coaching, and walk away with a finished pilot. $299, no strings attached.">
   <meta property="og:url" content="https://signalroompodcast.com/start-a-podcast">
   <meta property="og:image" content="https://signalroompodcast.com/assets/start-a-podcast-og.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -38,24 +38,45 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
   <link rel="stylesheet" href="css/style.css?v=20260712">
-    <style>
-    .sap-hero{padding-top:calc(var(--nav-height) + 2.5rem);padding-bottom:3rem;background:#12121F;color:#fff}
-    .sap-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,4rem);align-items:center}
-    .sap-hero img{display:block;width:100%;height:auto;border-radius:16px}
-    .sap-hero .hero-tagline{color:#00B894}
-    .sap-hero h1{font-size:clamp(2.3rem,4.4vw,3.9rem);line-height:1.06;letter-spacing:-0.03em;margin:.5rem 0 1rem;color:#fff}
-    .sap-hero p{color:#D0CBD6;font-size:1.1rem;line-height:1.6;max-width:560px}
-    .sap-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
-    .sap-card{border:1px solid #e3def0;border-radius:14px;padding:1.4rem;text-align:center;background:#fff}
-    .sap-card strong{display:block;font-size:2rem;color:var(--navy)}
-    .sap-card span{display:block;font-weight:700;color:var(--purple-primary);margin-top:.2rem}
-    .sap-card p{margin:.5rem 0 0;font-size:.95rem}
+  <style>
+    /* Tone down secondary nav button so the hero CTA owns the page */
+    .nav .nav-cta{background:transparent !important;border:1.5px solid var(--purple-primary);color:var(--purple-primary) !important}
+    .nav .nav-cta:hover{background:var(--purple-primary) !important;color:#fff !important}
+
+    .sap-hero{padding-top:calc(var(--nav-height) + 2.75rem);padding-bottom:3.5rem;background:radial-gradient(circle at 18% 20%, #24193d 0%, #12121F 60%);color:#fff}
+    .sap-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(1.75rem,4vw,4rem);align-items:center}
+    .sap-media{position:relative}
+    .sap-hero img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 20px 45px rgba(0,0,0,0.45);border:1px solid rgba(255,255,255,0.12)}
+    .sap-studio-badge{position:absolute;bottom:14px;left:14px;background:rgba(18,18,31,0.88);backdrop-filter:blur(6px);color:#fff;font-size:0.75rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:0.4rem 0.75rem;border-radius:999px;border:1px solid rgba(0,212,255,0.4);display:inline-flex;align-items:center;gap:0.45rem}
+    .sap-studio-badge::before{content:"";width:8px;height:8px;border-radius:50%;background:#00B894;display:inline-block}
+    .sap-hero .hero-tagline{color:#00D4FF;font-weight:700;letter-spacing:0.1em}
+    .sap-hero h1{font-size:clamp(2.35rem,4.4vw,3.85rem);line-height:1.06;letter-spacing:-0.03em;margin:.55rem 0 1rem;color:#fff}
+    .sap-hero .sap-sub{color:#D8D3E0;font-size:1.1rem;line-height:1.62;max-width:560px;margin:0 0 1.5rem}
+    .sap-cta-group{display:flex;flex-direction:column;align-items:flex-start;gap:0.65rem}
+    .sap-cta-group .btn-primary{padding:0.95rem 1.75rem;font-size:1.05rem;box-shadow:0 10px 25px rgba(108,92,231,0.35)}
+    .sap-micro{font-size:0.85rem;color:#A9A2B8;margin:0}
+    .sap-proof-line{margin-top:1.5rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,0.12);font-size:0.9rem;color:#BDB6CB;max-width:540px}
+    .sap-proof-line strong{color:#fff}
+
+    .sap-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem}
+    .sap-card{border:1px solid #e3def0;border-radius:14px;padding:1.5rem 1.4rem;text-align:center;background:#fff}
+    .sap-card strong{display:block;font-size:2.1rem;line-height:1.1;color:var(--navy)}
+    .sap-card span{display:block;font-weight:700;color:var(--purple-primary);margin-top:.3rem;font-size:1.05rem}
+    .sap-card p{margin:.55rem 0 0;font-size:.95rem;line-height:1.5}
+
     .sap-sessions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
-    .sap-session{border-radius:14px;padding:1.6rem;background:#faf7f2}
-    .sap-session h3{margin:.25rem 0 .6rem}
+    .sap-session{border-radius:14px;padding:1.75rem;background:#faf7f2;border:1px solid #ece5d8}
+    .sap-session h3{margin:.3rem 0 .65rem}
     .sap-label{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--purple-primary)}
+
+    .sap-fit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem;margin-top:1.5rem}
+    .sap-fit-item{background:#faf7f2;border-radius:12px;padding:1.25rem 1.35rem;border-left:3px solid var(--purple-primary)}
+    .sap-fit-item strong{display:block;color:var(--navy);margin-bottom:0.35rem;font-size:1rem}
+    .sap-fit-item p{margin:0;font-size:0.93rem;line-height:1.5}
+
     .sap-cta{text-align:center}
-    @media(max-width:760px){.sap-grid,.sap-sessions,.sap-cards{grid-template-columns:minmax(0,1fr)}}
+    .sap-cta p{max-width:540px;margin:0 auto 1.35rem}
+    @media(max-width:760px){.sap-grid,.sap-sessions,.sap-cards,.sap-fit-grid{grid-template-columns:minmax(0,1fr)}}
   </style>
 </head>
 <body>
@@ -80,56 +101,114 @@
       </button>
     </div>
   </nav>
+
   <main>
   <section class="sap-hero" aria-labelledby="sap-title">
     <div class="container sap-grid">
       <div>
-        <span class="hero-tagline">Coached Podcast Pilot &middot; $299</span>
-        <h1 id="sap-title">Make your first episode with a coach beside you.</h1>
-        <p>Two private sessions in a working Riverside studio with Chris Hutchins, host of The Signal Room. You leave with a finished pilot, honest feedback on your hosting, and a clear read on whether a show is right for you.</p>
-        <a href="https://forms.cloud.microsoft/r/QxQ95Qsr5h" class="btn btn-primary" target="_blank" rel="noopener">Book your pilot</a>
+        <span class="hero-tagline">Coached Podcast Pilot &middot; $299 &middot; No Gear or Commitment</span>
+        <h1 id="sap-title">Test-drive the host chair before you commit to a show.</h1>
+        <p class="sap-sub">You pick the topic and ask the questions. I’ll sit in the producer’s seat with you for two private sessions in a working Riverside studio—coaching you live, producing a finished 10–15 minute pilot, and giving you an honest read on whether a show is right for you.</p>
+        <div class="sap-cta-group">
+          <a href="https://forms.cloud.microsoft/r/QxQ95Qsr5h" class="btn btn-primary" target="_blank" rel="noopener">Test-Drive Your First Episode &rarr;</a>
+          <p class="sap-micro">All files are yours to keep &middot; Zero ongoing contract</p>
+        </div>
+        <p class="sap-proof-line">Coached 1-on-1 by <strong>Chris Hutchins</strong>, host of <em>The Signal Room</em> (60+ episodes published) and 30+ year healthcare operations executive.</p>
       </div>
-      <img src="/assets/start-a-podcast-studio-836.webp" srcset="/assets/start-a-podcast-studio-836.webp 836w, /assets/start-a-podcast-studio-1280.webp 1280w" sizes="(max-width:760px) 100vw, 600px" width="1280" height="720" alt="Chris Hutchins coaching a remote podcast session from his studio" loading="eager" fetchpriority="high" decoding="async">
+      <div class="sap-media">
+        <img src="/assets/start-a-podcast-studio-836.webp" srcset="/assets/start-a-podcast-studio-836.webp 836w, /assets/start-a-podcast-studio-1280.webp 1280w" sizes="(max-width:760px) 100vw, 600px" width="1280" height="720" alt="Chris Hutchins coaching a remote podcast session from his studio" loading="eager" fetchpriority="high" decoding="async">
+        <span class="sap-studio-badge">Live Riverside Studio</span>
+      </div>
     </div>
   </section>
 
   <section class="section">
     <div class="container">
       <div class="sap-cards">
-        <div class="sap-card"><strong>2</strong><span>Coaching sessions</span><p>30 minutes to shape the show, 45 to record it</p></div>
-        <div class="sap-card"><strong>1</strong><span>Finished pilot</span><p>10 to 15 minutes, edited video and audio, plus a teaser clip</p></div>
-        <div class="sap-card"><strong>$299</strong><span>One time</span><p>No ongoing commitment, and the files are yours to keep</p></div>
+        <div class="sap-card">
+          <strong>2</strong>
+          <span>Private Studio Sessions</span>
+          <p>30 min to dial in your topic &amp; questions, 45 min in the host chair</p>
+        </div>
+        <div class="sap-card">
+          <strong>1</strong>
+          <span>Broadcast-Ready Pilot</span>
+          <p>Edited 10–15 min video &amp; audio episode, plus a social teaser clip</p>
+        </div>
+        <div class="sap-card">
+          <strong>$299</strong>
+          <span>Flat &mdash; No Strings</span>
+          <p>No gear to buy, no subscription, and every file is yours to keep</p>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="section section-alt" aria-labelledby="sap-sessions-title">
     <div class="container">
-      <div class="section-header"><span class="section-label">How it works</span><h2 id="sap-sessions-title">Two sessions, one finished episode</h2></div>
+      <div class="section-header">
+        <span class="section-label">How it works</span>
+        <h2 id="sap-sessions-title">Two focused sessions, one finished episode</h2>
+      </div>
       <div class="sap-sessions">
-        <div class="sap-session"><div class="sap-label">Session 1 &middot; 30 minutes</div><h3>Shape the show and rehearse</h3><p>We define your listener and purpose, pick a pilot topic, outline the episode, check your sound and camera, and practice your opening.</p></div>
-        <div class="sap-session"><div class="sap-label">Session 2 &middot; 45 minutes</div><h3>Record the pilot</h3><p>A warm up, then you record a 10 to 15 minute episode with coaching along the way. We close with a debrief on what felt natural and what to work on.</p></div>
+        <div class="sap-session">
+          <div class="sap-label">Session 1 &middot; 30 minutes</div>
+          <h3>Shape the show and rehearse</h3>
+          <p>We define your listener and point of view, pick a sharp pilot topic, outline your questions, dial in your mic and camera, and practice your opening so you sound natural from minute one.</p>
+        </div>
+        <div class="sap-session">
+          <div class="sap-label">Session 2 &middot; 45 minutes</div>
+          <h3>Record the pilot</h3>
+          <p>A quick warm-up, then you take the host chair and record a 10 to 15 minute episode with real-time coaching along the way. We finish with a candid debrief on what clicked and where to sharpen.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="section" aria-labelledby="sap-get-title">
     <div class="container">
-      <div class="section-header"><span class="section-label">What you receive</span><h2 id="sap-get-title">Delivered within five business days</h2></div>
-      <div class="sap-cards">
-        <div class="sap-card"><span>Your pilot</span><p>Lightly edited video and audio files</p></div>
-        <div class="sap-card"><span>A teaser clip</span><p>30 to 60 seconds, captioned</p></div>
-        <div class="sap-card"><span>A written assessment</span><p>Strengths, three priorities and a starter plan with three episode ideas</p></div>
+      <div class="section-header">
+        <span class="section-label">What you walk away with</span>
+        <h2 id="sap-get-title">Delivered within five business days</h2>
       </div>
-      <p style="margin-top:1.5rem;text-align:center;">Publishing is optional and always your call. You keep every file whether or not you continue.</p>
+      <div class="sap-cards">
+        <div class="sap-card">
+          <span>Your Finished Pilot</span>
+          <p>Cleanly edited video and audio files ready to share or keep private</p>
+        </div>
+        <div class="sap-card">
+          <span>A Social Teaser Clip</span>
+          <p>30 to 60 seconds, captioned and formatted for LinkedIn</p>
+        </div>
+        <div class="sap-card">
+          <span>Candid Host Assessment</span>
+          <p>Written feedback on your strengths, three priorities, and a starter plan with three episode ideas</p>
+        </div>
+      </div>
+
+      <div class="sap-fit-grid" aria-label="Who this is built for">
+        <div class="sap-fit-item">
+          <strong>"I don't know if I'd be good at it."</strong>
+          <p>Hear and see yourself running a real conversation before spending a dime on equipment or branding.</p>
+        </div>
+        <div class="sap-fit-item">
+          <strong>"I'm not ready for a weekly grind."</strong>
+          <p>No 12-episode retainer or production contract. Do one episode, see how it feels, and decide from there.</p>
+        </div>
+        <div class="sap-fit-item">
+          <strong>"I don't want to mess with tech."</strong>
+          <p>Just bring your laptop and standard headphones—I handle the Riverside studio, recording, and editing.</p>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="section section-alt sap-cta" aria-labelledby="sap-book-title">
     <div class="container">
-      <h2 id="sap-book-title">Ready to hear yourself as a host?</h2>
-      <p>Leave your name and email and we will email you to schedule your two sessions.</p>
-      <a href="https://forms.cloud.microsoft/r/QxQ95Qsr5h" class="btn btn-primary" target="_blank" rel="noopener">Book your pilot</a>
+      <h2 id="sap-book-title">Ready to sit in the host chair?</h2>
+      <p>Tell me the topic you have in mind and I will email you directly to schedule your two sessions.</p>
+      <a href="https://forms.cloud.microsoft/r/QxQ95Qsr5h" class="btn btn-primary" target="_blank" rel="noopener">Claim Your Pilot Spot &rarr;</a>
+      <p class="sap-micro" style="margin-top:0.75rem;">Publishing is optional and always your call. You keep every file either way.</p>
     </div>
   </section>
   </main>
@@ -149,8 +228,10 @@
             <li><a href="/guests">Guests</a></li>
             <li><a href="/about">About</a></li>
             <li><a href="/be-a-guest">Be a Guest</a></li>
-                <li><a href="/sponsor">Sponsor the Show</a></li>
-            <li><a href="/faq">FAQ</a></li><li><a href="/start-a-podcast">Start a Podcast</a></li><li><a href="/contact">Contact</a></li>
+            <li><a href="/sponsor">Sponsor the Show</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/start-a-podcast">Start a Podcast</a></li>
+            <li><a href="/contact">Contact</a></li>
             <li><a href="/privacy-policy">Privacy Policy</a></li>
           </ul>
         </div>
