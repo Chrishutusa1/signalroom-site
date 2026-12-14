@@ -1374,4 +1374,19 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://signalroompodcast.com/episodes/season-2-trailer</loc>
+    <lastmod>2026-10-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OUcCGbN21kU/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Are Doctors Too Dependent on AI? | Season 2 Trailer | The Signal Room</video:title>
+      <video:description>Season 2 of The Signal Room brings health system leaders, clinicians and builders into the AI decisions hospitals are making right now. Host Chris Hutchins asks: who signs off, who owns the risk, and what happens when a model gets it wrong.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/OUcCGbN21kU</video:player_loc>
+      <video:duration>155</video:duration>
+      <video:publication_date>2026-10-24</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>
