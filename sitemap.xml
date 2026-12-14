@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://signalroompodcast.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://signalroompodcast.com/episodes</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://signalroompodcast.com/guests</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1014,6 +1014,21 @@
       <video:player_loc>https://www.youtube.com/embed/RLjGMJWZ1bs</video:player_loc>
       <video:duration>3033</video:duration>
       <video:publication_date>2026-12-03</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://signalroompodcast.com/episodes/healthcare-ai-vendor-contracts</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/3IdGq4OM7PU/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Healthcare AI Contracts: What Data Privacy Terms Should You Check?</video:title>
+      <video:description>Charlyn Ho, founder of Rikka Law Group, on what healthcare AI contracts let vendors do with your data, what "improve our services" really means, and when to bring legal counsel into AI product design.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/3IdGq4OM7PU</video:player_loc>
+      <video:duration>2570</video:duration>
+      <video:publication_date>2026-12-16</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
