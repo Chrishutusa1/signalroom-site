@@ -97,8 +97,8 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://signalroompodcast.com/start-a-podcast</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://signalroompodcast.com/your-screen-test</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -733,6 +733,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://signalroompodcast.com/episodes/healthcare-ai-metabolic-health-behavior-change</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OySwxd88wUM/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Healthcare AI and Metabolic Health: Turning Data Into Behavior Change</video:title>
+      <video:description>Sandeep Misra, co-founder of Heald, on how care teams can use CGM data, wearables, and AI-driven pattern recognition to change behavior—while keeping clinical decisions with clinicians.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/OySwxd88wUM</video:player_loc>
+      <video:duration>3815</video:duration>
+      <video:publication_date>2026-12-11</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://signalroompodcast.com/episodes/healthcare-ai-not-one-size-fits-all</loc>
     <lastmod>2026-04-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -744,6 +759,21 @@
       <video:player_loc>https://www.youtube.com/embed/fwVp0NsSFSI</video:player_loc>
       <video:duration>1436</video:duration>
       <video:publication_date>2025-11-26T06:00:42Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://signalroompodcast.com/episodes/healthcare-ai-vendor-contracts</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/3IdGq4OM7PU/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Healthcare AI Contracts: What Data Privacy Terms Should You Check?</video:title>
+      <video:description>Charlyn Ho, founder of Rikka Law Group, on what healthcare AI contracts let vendors do with your data, what "improve our services" really means, and when to bring legal counsel into AI product design.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/3IdGq4OM7PU</video:player_loc>
+      <video:duration>2570</video:duration>
+      <video:publication_date>2026-12-16</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -943,6 +973,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://signalroompodcast.com/episodes/resilience-at-work-high-performers</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/navE5KZU2RU/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Resilience at Work: Why High Performers Struggle in Silence</video:title>
+      <video:description>Luisa Diaz, Co-Founder of JadeScale, on what leaders miss when high performers keep delivering while quietly struggling, and why AI should amplify thinking instead of replacing it.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/navE5KZU2RU</video:player_loc>
+      <video:duration>3332</video:duration>
+      <video:publication_date>2026-12-14</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://signalroompodcast.com/episodes/responsible-ai-addiction-treatment</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -988,6 +1033,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://signalroompodcast.com/episodes/season-2-trailer</loc>
+    <lastmod>2026-10-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OUcCGbN21kU/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Are Doctors Too Dependent on AI? | Season 2 Trailer | The Signal Room</video:title>
+      <video:description>Season 2 of The Signal Room brings health system leaders, clinicians and builders into the AI decisions hospitals are making right now. Host Chris Hutchins asks: who signs off, who owns the risk, and what happens when a model gets it wrong.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/OUcCGbN21kU</video:player_loc>
+      <video:duration>155</video:duration>
+      <video:publication_date>2026-10-24</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://signalroompodcast.com/episodes/shadow-ai-governance-healthcare</loc>
     <lastmod>2026-10-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -1014,36 +1074,6 @@
       <video:player_loc>https://www.youtube.com/embed/RLjGMJWZ1bs</video:player_loc>
       <video:duration>3033</video:duration>
       <video:publication_date>2026-12-03</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://signalroompodcast.com/episodes/healthcare-ai-vendor-contracts</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/3IdGq4OM7PU/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Healthcare AI Contracts: What Data Privacy Terms Should You Check?</video:title>
-      <video:description>Charlyn Ho, founder of Rikka Law Group, on what healthcare AI contracts let vendors do with your data, what "improve our services" really means, and when to bring legal counsel into AI product design.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/3IdGq4OM7PU</video:player_loc>
-      <video:duration>2570</video:duration>
-      <video:publication_date>2026-12-16</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://signalroompodcast.com/episodes/resilience-at-work-high-performers</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/navE5KZU2RU/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Resilience at Work: Why High Performers Struggle in Silence</video:title>
-      <video:description>Luisa Diaz, Co-Founder of JadeScale, on what leaders miss when high performers keep delivering while quietly struggling, and why AI should amplify thinking instead of replacing it.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/navE5KZU2RU</video:player_loc>
-      <video:duration>3332</video:duration>
-      <video:publication_date>2026-12-14</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -1388,20 +1418,5 @@
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://signalroompodcast.com/episodes/season-2-trailer</loc>
-    <lastmod>2026-10-24</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/OUcCGbN21kU/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Are Doctors Too Dependent on AI? | Season 2 Trailer | The Signal Room</video:title>
-      <video:description>Season 2 of The Signal Room brings health system leaders, clinicians and builders into the AI decisions hospitals are making right now. Host Chris Hutchins asks: who signs off, who owns the risk, and what happens when a model gets it wrong.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/OUcCGbN21kU</video:player_loc>
-      <video:duration>155</video:duration>
-      <video:publication_date>2026-10-24</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
   </url>
 </urlset>

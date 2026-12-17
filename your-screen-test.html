@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://signalroompodcast.com/your-screen-test">
+  <title>Your Screen Test | The Signal Room</title>
+  <meta name="description" content="Try hosting a podcast before committing. Two private coaching sessions, live production, and a finished 10–15 minute pilot. $299, no strings attached.">
+  <link rel="icon" href="assets/logos/Signal_Room_Cover_FINAL_v2.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logos/sr-square.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Test-Drive Hosting Your Own Podcast | Coached Pilot">
+  <meta property="og:description" content="Sit in the host chair for one real episode. You pick the topic, ask the questions, get 1-on-1 coaching, and walk away with a finished pilot. $299, no strings attached.">
+  <meta property="og:url" content="https://signalroompodcast.com/your-screen-test">
+  <meta property="og:image" content="https://signalroompodcast.com/assets/start-a-podcast-og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+  <script>
+    // Production-only: previews and local builds must not send analytics.
+    if (location.hostname === "signalroompodcast.com" || location.hostname === "www.signalroompodcast.com") {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', 'G-RZNHLJSRW3', {transport_type: 'beacon'});
+      var gaScript = document.createElement('script');
+      gaScript.async = true;
+      gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-RZNHLJSRW3';
+      document.head.appendChild(gaScript);
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="css/style.css?v=20260712">
+  <style>
+    /* Tone down secondary nav button so the hero CTA owns the page */
+    .nav .nav-cta{background:transparent !important;border:1.5px solid var(--purple-primary);color:var(--purple-primary) !important}
+    .nav .nav-cta:hover{background:var(--purple-primary) !important;color:#fff !important}
+
+    .sap-hero{padding-top:calc(var(--nav-height) + 2.75rem);padding-bottom:3.5rem;background:radial-gradient(circle at 18% 20%, #24193d 0%, #12121F 60%);color:#fff}
+    .sap-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(1.75rem,4vw,4rem);align-items:center}
+    .sap-media{position:relative}
+    .sap-hero img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 20px 45px rgba(0,0,0,0.45);border:1px solid rgba(255,255,255,0.12)}
+    .sap-studio-badge{position:absolute;bottom:14px;left:14px;background:rgba(18,18,31,0.88);backdrop-filter:blur(6px);color:#fff;font-size:0.75rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:0.4rem 0.75rem;border-radius:999px;border:1px solid rgba(0,212,255,0.4);display:inline-flex;align-items:center;gap:0.45rem}
+    .sap-studio-badge::before{content:"";width:8px;height:8px;border-radius:50%;background:#00B894;display:inline-block}
+    .sap-hero .hero-tagline{color:#00D4FF;font-weight:700;letter-spacing:0.1em}
+    .sap-hero h1{font-size:clamp(2.35rem,4.4vw,3.85rem);line-height:1.06;letter-spacing:-0.03em;margin:.55rem 0 1rem;color:#fff}
+    .sap-hero .sap-sub{color:#D8D3E0;font-size:1.1rem;line-height:1.62;max-width:560px;margin:0 0 1.5rem}
+    .sap-cta-group{display:flex;flex-direction:column;align-items:flex-start;gap:0.65rem}
+    .sap-cta-group .btn-primary{padding:0.95rem 1.75rem;font-size:1.05rem;box-shadow:0 10px 25px rgba(108,92,231,0.35)}
+    .sap-micro{font-size:0.85rem;color:#A9A2B8;margin:0}
+    .sap-proof-line{margin-top:1.5rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,0.12);font-size:0.9rem;color:#BDB6CB;max-width:540px}
+    .sap-proof-line strong{color:#fff}
+
+    .sap-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem}
+    .sap-card{border:1px solid #e3def0;border-radius:14px;padding:1.5rem 1.4rem;text-align:center;background:#fff}
+    .sap-card strong{display:block;font-size:2.1rem;line-height:1.1;color:var(--navy)}
+    .sap-card span{display:block;font-weight:700;color:var(--purple-primary);margin-top:.3rem;font-size:1.05rem}
+    .sap-card p{margin:.55rem 0 0;font-size:.95rem;line-height:1.5}
+
+    .sap-sessions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+    .sap-session{border-radius:14px;padding:1.75rem;background:#faf7f2;border:1px solid #ece5d8}
+    .sap-session h3{margin:.3rem 0 .65rem}
+    .sap-label{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--purple-primary)}
+
+    .sap-fit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem;margin-top:1.5rem}
+    .sap-fit-item{background:#faf7f2;border-radius:12px;padding:1.25rem 1.35rem;border-left:3px solid var(--purple-primary)}
+    .sap-fit-item strong{display:block;color:var(--navy);margin-bottom:0.35rem;font-size:1rem}
+    .sap-fit-item p{margin:0;font-size:0.93rem;line-height:1.5}
+
+    .sap-cta{text-align:center}
+    .sap-cta p{max-width:540px;margin:0 auto 1.35rem}
+    @media(max-width:760px){.sap-grid,.sap-sessions,.sap-cards,.sap-fit-grid{grid-template-columns:minmax(0,1fr)}}
+  </style>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="ZfzkhjFJt0VrAbFx7tR/zg" async></script></head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="/" class="nav-brand">
+        <img src="assets/logos/Signal_Room_Cover_FINAL_v2.png" alt="The Signal Room" width="40" height="40">
+        <span>The Signal Room</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/episodes">Episodes</a></li>
+        <li><a href="/articles/">Articles</a></li>
+        <li><a href="/guests">Guests</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/be-a-guest">Be a Guest</a></li>
+        <li><a href="/your-screen-test" class="active">Your Screen Test</a></li>
+        <li><a href="https://chrisjhutchins.com/speaking/" target="_blank" rel="noopener" class="nav-cta">Book Chris to Speak</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+  <section class="sap-hero" aria-labelledby="sap-title">
+    <div class="container sap-grid">
+      <div>
+        <span class="hero-tagline">Coached Podcast Pilot &middot; $299 &middot; No Gear or Commitment</span>
+        <h1 id="sap-title">Test-drive the host chair before you commit to a show.</h1>
+        <p class="sap-sub">You pick the topic and ask the questions. I’ll sit in the producer’s seat with you for two private sessions in a working Riverside studio—coaching you live, producing a finished 10–15 minute pilot, and giving you an honest read on whether a show is right for you.</p>
+        <div class="sap-cta-group">
+          <a href="https://forms.cloud.microsoft/r/QxQ95Qsr5h" class="btn btn-primary" target="_blank" rel="noopener">Test-Drive Your First Episode &rarr;</a>
+          <p class="sap-micro">All files are yours to keep &middot; Zero ongoing contract</p>
+        </div>
+        <p class="sap-proof-line">Coached 1-on-1 by <strong>Chris Hutchins</strong>, host of <em>The Signal Room</em> (60+ episodes published) and 30+ year healthcare operations executive.</p>
+      </div>
+      <div class="sap-media">
+        <img src="/assets/start-a-podcast-studio-836.webp" srcset="/assets/start-a-podcast-studio-836.webp 836w, /assets/start-a-podcast-studio-1280.webp 1280w" sizes="(max-width:760px) 100vw, 600px" width="1280" height="720" alt="Chris Hutchins coaching a remote podcast session from his studio" loading="eager" fetchpriority="high" decoding="async">
+        <span class="sap-studio-badge">Live Riverside Studio</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="sap-cards">
+        <div class="sap-card">
+          <strong>2</strong>
+          <span>Private Studio Sessions</span>
+          <p>30 min to dial in your topic &amp; questions, 45 min in the host chair</p>
+        </div>
+        <div class="sap-card">
+          <strong>1</strong>
+          <span>Broadcast-Ready Pilot</span>
+          <p>Edited 10–15 min video &amp; audio episode, plus a social teaser clip</p>
+        </div>
+        <div class="sap-card">
+          <strong>$299</strong>
+          <span>Flat &mdash; No Strings</span>
+          <p>No gear to buy, no subscription, and every file is yours to keep</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="sap-sessions-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">How it works</span>
+        <h2 id="sap-sessions-title">Two focused sessions, one finished episode</h2>
+      </div>
+      <div class="sap-sessions">
+        <div class="sap-session">
+          <div class="sap-label">Session 1 &middot; 30 minutes</div>
+          <h3>Shape the show and rehearse</h3>
+          <p>We define your listener and point of view, pick a sharp pilot topic, outline your questions, dial in your mic and camera, and practice your opening so you sound natural from minute one.</p>
+        </div>
+        <div class="sap-session">
+          <div class="sap-label">Session 2 &middot; 45 minutes</div>
+          <h3>Record the pilot</h3>
+          <p>A quick warm-up, then you take the host chair and record a 10 to 15 minute episode with real-time coaching along the way. We finish with a candid debrief on what clicked and where to sharpen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="sap-get-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What you walk away with</span>
+        <h2 id="sap-get-title">Delivered within five business days</h2>
+      </div>
+      <div class="sap-cards">
+        <div class="sap-card">
+          <span>Your Finished Pilot</span>
+          <p>Cleanly edited video and audio files ready to share or keep private</p>
+        </div>
+        <div class="sap-card">
+          <span>A Social Teaser Clip</span>
+          <p>30 to 60 seconds, captioned and formatted for LinkedIn</p>
+        </div>
+        <div class="sap-card">
+          <span>Candid Host Assessment</span>
+          <p>Written feedback on your strengths, three priorities, and a starter plan with three episode ideas</p>
+        </div>
+      </div>
+
+      <div class="sap-fit-grid" aria-label="Who this is built for">
+        <div class="sap-fit-item">
+          <strong>"I don't know if I'd be good at it."</strong>
+          <p>Hear and see yourself running a real conversation before spending a dime on equipment or branding.</p>
+        </div>
+        <div class="sap-fit-item">
+          <strong>"I'm not ready for a weekly grind."</strong>
+          <p>No 12-episode retainer or production contract. Do one episode, see how it feels, and decide from there.</p>
+        </div>
+        <div class="sap-fit-item">
+          <strong>"I don't want to mess with tech."</strong>
+          <p>Just bring your laptop and standard headphones—I handle the Riverside studio, recording, and editing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt sap-cta" aria-labelledby="sap-book-title">
+    <div class="container">
+      <h2 id="sap-book-title">Ready to sit in the host chair?</h2>
+      <p>Tell me the topic you have in mind and I will email you directly to schedule your two sessions.</p>
+      <a href="https://forms.cloud.microsoft/r/QxQ95Qsr5h" class="btn btn-primary" target="_blank" rel="noopener">Claim Your Pilot Spot &rarr;</a>
+      <p class="sap-micro" style="margin-top:0.75rem;">Publishing is optional and always your call. You keep every file either way.</p>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="/assets/logos/Signal_Room_Cover_FINAL_v2.png" alt="The Signal Room" width="48" height="48">
+          <p>Leadership, ethics, and innovation in healthcare AI, amplified. A production of Hutchins Data Strategy Consultants.</p>
+        </div>
+        <div>
+          <h4>Podcast</h4>
+          <ul class="footer-links">
+            <li><a href="/episodes">All Episodes</a></li>
+            <li><a href="/articles/">Articles</a></li>
+            <li><a href="/guests">Guests</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/be-a-guest">Be a Guest</a></li>
+            <li><a href="/sponsor">Sponsors</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/your-screen-test">Your Screen Test</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Listen &amp; Watch</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.youtube.com/@SignalRoomPodcast" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://podcasts.apple.com/us/podcast/the-signal-room-healthcare-ai-strategy-governance/id1850988366" target="_blank" rel="noopener">Apple Podcasts</a></li>
+            <li><a href="https://open.spotify.com/show/3zUsHNLvnGE90gUaNULucZ" target="_blank" rel="noopener">Spotify</a></li>
+            <li><a href="https://music.amazon.com/podcasts/776b3a30-dc76-400d-a6ca-9f11f6cb15ab/the-signal-room-healthcare-ai-strategy-governance" target="_blank" rel="noopener">Amazon Music</a></li>
+            <li><a href="https://www.iheart.com/podcast/269-the-signal-room-healthcare-305174135/" target="_blank" rel="noopener">iHeartRadio</a></li>
+            <li><a href="https://www.pandora.com/podcast/the-signal-room-healthcare-ai-strategy-and-governance/PC:1001117115" target="_blank" rel="noopener">Pandora</a></li>
+            <li><a href="https://www.audible.com/podcast/The-Signal-Room-AI-in-Healthcare-Strategy-Governance-Ethical-Leadership/B0FZVY5WBF" target="_blank" rel="noopener">Audible</a></li>
+            <li><a href="https://tunein.com/podcasts/Business--Economics-Podcasts/The-Signal-Room--Healthcare-AI-Strategy--Governance-p4740772/" target="_blank" rel="noopener">TuneIn</a></li>
+            <li><a href="https://pocketcasts.com/podcast/the-signal-room-healthcare-ai-strategy-governance/86c88d90-9c8e-013e-8071-0affdb99cfd5" target="_blank" rel="noopener">Pocket Casts</a></li>
+          </ul>
+        </div>
+        <div>
+        </div>
+        <div>
+          <h4>Topics</h4>
+          <ul class="footer-links">
+            <li><a href="/topics/healthcare-ai-strategy">Healthcare AI Strategy</a></li>
+            <li><a href="/topics/ai-ethics-governance">AI Ethics &amp; Governance</a></li>
+            <li><a href="/topics/healthcare-data-security">Data Quality &amp; Security</a></li>
+            <li><a href="/topics/clinical-ai-patient-care">Clinical AI &amp; Patient Care</a></li>
+          </ul>
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="https://hutchinsdatastrategy.com" target="_blank" rel="noopener">Hutchins Data Strategy Consultants</a></li>
+            <li><a href="https://chrisjhutchins.com/speaking/" target="_blank" rel="noopener">Book Chris to Speak</a></li>
+            <li><a href="https://www.linkedin.com/in/chutchins-healthcare" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://aihealthpulse.beehiiv.com" target="_blank" rel="noopener">AI Health Pulse</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <script>document.write(new Date().getFullYear())</script> The Signal Room. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="https://www.youtube.com/@SignalRoomPodcast" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31.4 31.4 0 000 12a31.4 31.4 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31.4 31.4 0 0024 12a31.4 31.4 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/chutchins-healthcare" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.1zM5.3 7.4a2.1 2.1 0 110-4.2 2.1 2.1 0 010 4.2zM7.1 20.4H3.5V9h3.6v11.4zM22.2 0H1.8C.8 0 0 .8 0 1.8v20.4c0 1 .8 1.8 1.8 1.8h20.4c1 0 1.8-.8 1.8-1.8V1.8c0-1-.8-1.8-1.8-1.8z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Nav scroll effect
+    const nav = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    // Mobile nav toggle
+    document.getElementById('navToggle').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

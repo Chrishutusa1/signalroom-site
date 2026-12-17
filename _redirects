@@ -163,6 +163,11 @@ https://main--signalroom.netlify.app/*    https://signalroompodcast.com/:splat  
 /articles/hospital-of-the-future-ai-native.html   /articles/hospital-of-the-future-ai-native   301!
 /Articles/hospital-of-the-future-ai-native.html   /articles/hospital-of-the-future-ai-native   301!
 
+# Start a Podcast was renamed Your Screen Test (Dec 2026). Forced: start-a-podcast.html
+# is still in the repo and would otherwise shadow the rule.
+/start-a-podcast  /your-screen-test  301!
+/your-screen-test.html  /your-screen-test  301!
+
 # Repo docs: keep out of the served site (publish=".", so root files are public).
 # Force flag required — the files exist in the deploy and would shadow a plain rule.
 /PROJECT.md    /404.html    404!
@@ -402,6 +407,6 @@ https://main--signalroom.netlify.app/*    https://signalroompodcast.com/:splat  
 /episodes/ai-emergency-medicine.html  /episodes/ai-emergency-medicine  301!
 /episodes/health-data-interoperability-patient-records.html  /episodes/health-data-interoperability-patient-records  301!
 /episodes/shadow-ai-in-healthcare.html  /episodes/shadow-ai-in-healthcare  301!
-/start-a-podcast.html  /start-a-podcast  301!
+/start-a-podcast.html  /your-screen-test  301!
 /sponsor.html  /sponsor  301!
 /episodes/telemedicine-ai-healthcare.html  /episodes/telemedicine-ai-healthcare  301!

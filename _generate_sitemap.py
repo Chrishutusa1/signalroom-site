@@ -55,7 +55,7 @@ LEGACY_VIDEO_SITEMAP = ROOT / "video-sitemap.xml"  # retired; read once for migr
 VIDEO_NS = "http://www.google.com/schemas/sitemap-video/1.1"
 VIDEO_TAGS = ("thumbnail_loc", "title", "description", "player_loc",
               "duration", "publication_date", "family_friendly")
-EXCLUDE = {"404.html"}
+EXCLUDE = {"404.html", "start-a-podcast.html"}  # start-a-podcast 301s to /your-screen-test
 
 # Curated changefreq/priority for root pages. A new root page not listed
 # here gets NEW_ROOT_DEFAULT and a loud note to curate it.
@@ -64,7 +64,7 @@ PAGE_META = {
     "":                                     ("weekly", "1.0"),
     "about":                                ("monthly", "0.7"),
     "be-a-guest":                           ("monthly", "0.6"),
-    "start-a-podcast":                      ("monthly", "0.6"),
+    "your-screen-test":                     ("monthly", "0.6"),
     "sponsor":                              ("monthly", "0.6"),
     "best-healthcare-ai-podcast":           ("monthly", "0.8"),
     "clinical-ai-patient-care-podcast":     ("monthly", "0.8"),
