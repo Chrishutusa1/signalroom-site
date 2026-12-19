@@ -338,7 +338,7 @@ AI Search
 
 Darcy Sullivan
 
-Local SEO and AI Search for Clinics
+How Patients Find Clinics in AI Search
 
 Darcy Sullivan on how clinics get found in AI search and local SEO—trust signals, reviews that name services, and where ChatGPT shapes patient choices.
 
