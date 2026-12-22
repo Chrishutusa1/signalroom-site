@@ -1,4 +1,4 @@
-import {addDownloadLibrary, initReviewDownloads} from './review-downloads.mjs';
+import {addDownloadLibrary, initReviewCopy, initReviewDownloads} from './review-downloads.mjs';
 import {isPublisherOwner,handlePublisherOwner,addPublisherNavigation} from './publisher-owner.mjs';
 const encoder = new TextEncoder();
 const escape = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -12,7 +12,7 @@ const page = (episode,message='',verify=false,email='') => `<!doctype html><html
 const submitScript = `document.addEventListener('submit',async event=>{const form=event.target;if(!(form instanceof HTMLFormElement)||form.hasAttribute('data-native-submit'))return;event.preventDefault();const button=form.querySelector('button');button.disabled=true;button.textContent='Please wait…';try{const result=await fetch(form.action,{method:'POST',credentials:'same-origin',body:new URLSearchParams(new FormData(form))});const text=await result.text();if(!result.headers.get('content-type')?.includes('text/html'))throw new Error('Please refresh the page and try again.');const parsed=new DOMParser().parseFromString(text,'text/html');document.head.replaceWith(parsed.head);document.body.replaceWith(parsed.body);document.dispatchEvent(new Event('sr:review-ready'));history.replaceState(null,'',location.pathname.replace(/\\/(request|verify|logout)$/, '/'));}catch(error){button.disabled=false;button.textContent='Try again';let message=document.getElementById('submit-error');if(!message){message=document.createElement('p');message.id='submit-error';message.setAttribute('role','alert');form.append(message);}message.textContent='We could not complete that request. Please try again.';}});`;
 const html = (body,status=200,extra={}) => {
  const nonce=random();
- const readyScript=`${submitScript};(${initReviewDownloads.toString()})();document.addEventListener('sr:review-ready',${initReviewDownloads.toString()});`;
+ const readyScript=`${submitScript};(${initReviewCopy.toString()})();(${initReviewDownloads.toString()})();document.addEventListener('sr:review-ready',${initReviewDownloads.toString()});`;
  const script=`<script nonce="${nonce}">${readyScript}</script>`;
  const rendered=/<\/body\s*>/i.test(body)?body.replace(/<\/body\s*>/i,script+'$&'):/<\/html\s*>/i.test(body)?body.replace(/<\/html\s*>/i,script+'$&'):body+script;
  return response(rendered,status,{'Content-Type':'text/html; charset=utf-8','Content-Security-Policy':headers['Content-Security-Policy']+`; script-src 'nonce-${nonce}'; connect-src 'self'`,...extra});

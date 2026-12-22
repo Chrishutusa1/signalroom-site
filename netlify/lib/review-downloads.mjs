@@ -66,3 +66,16 @@ export function initReviewDownloads() {
   });
  }
 }
+
+// Serialised into the same nonce-protected script. Packages carry their own copy script, which the page policy blocks.
+// One listener on the document, so it also covers a page swapped in after sign-in.
+export function initReviewCopy() {
+ document.addEventListener('click',async event=>{
+  const button=event.target.closest?.('button.copy'),text=button?.parentNode.querySelector('textarea');
+  if(!text)return;
+  const label=button.dataset.label||=button.textContent;
+  try{await navigator.clipboard.writeText(text.value);button.textContent='Copied';}
+  catch{text.select();button.textContent='Press Ctrl+C to copy';}
+  setTimeout(()=>{button.textContent=label;},1500);
+ });
+}
