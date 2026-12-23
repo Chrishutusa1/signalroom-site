@@ -64,6 +64,12 @@ def build_ep_index():
 TOPICS = {
 
     "healthcare-ai-strategy": [
+        dict(slug="psychology-of-ai-adoption-gleb-tsipursky",
+             thumbnail_url="https://i.ytimg.com/vi/P4kQIOMUdd4/maxresdefault.jpg",
+             card_title="AI in Healthcare: Why Do Clinicians Resist It?",
+             card_desc="Dr. Gleb Tsipursky on the psychology of AI adoption: anxiety, identity threat and shame, forced use, AI agents and why the doctor gets the final decision.",
+             guest_display="Dr. Gleb Tsipursky",
+             ep_label="Season 2, Episode 13"),
         dict(slug="cell-gene-therapy-access",
              thumbnail_url="https://i.ytimg.com/vi/cnZXXQ-jPY4/maxresdefault.jpg",
              card_title="Cell and Gene Therapy: Why a Cure Isn&#x27;t Enough",

@@ -1,6 +1,7 @@
 // LinkedIn profile links for Signal Room Podcast guests
 (function() {
     var linkedInUrls = {
+        'Dr. Gleb Tsipursky': 'https://www.linkedin.com/in/dr-gleb-tsipursky/',
         'Dr. Laura Purdy': 'https://www.linkedin.com/in/laura-purdy-md',
         'Boris Berenberg': 'https://www.linkedin.com/in/borisberenberg',
         'Jay Sunchu': 'https://www.linkedin.com/in/jsunchu/',
