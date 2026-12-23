@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://signalroompodcast.com/episodes/data-governance-for-ai-paula-reece">
+  <title>Data Governance for AI: Garbage In at Scale | Paula Reece</title>
+  <meta name="description" content="Paula Reece of DataOps by Paula, formerly at Takeda, explains why data governance and master data decide whether AI projects hold up.">
+  <link rel="icon" href="../assets/logos/Signal_Room_Cover_FINAL_v2.png" type="image/png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Data Governance for AI: Why Garbage In Becomes Garbage at Scale | Paula Reece | The Signal Room with Chris Hutchins">
+  <meta property="og:description" content="Paula Reece of DataOps by Paula, formerly at Takeda, explains why data governance and master data decide whether AI projects hold up.">
+  <meta property="og:image" content="https://i.ytimg.com/vi/KdhfGqqqoKk/maxresdefault.jpg">
+  <meta property="og:url" content="https://signalroompodcast.com/episodes/data-governance-for-ai-paula-reece">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+  <script>
+    // Production-only: previews and local builds must not send analytics.
+    if (location.hostname === "signalroompodcast.com" || location.hostname === "www.signalroompodcast.com") {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', 'G-RZNHLJSRW3', {transport_type: 'beacon'});
+      var gaScript = document.createElement('script');
+      gaScript.async = true;
+      gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-RZNHLJSRW3';
+      document.head.appendChild(gaScript);
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/style.css?v=20260712">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "PodcastEpisode",
+    "Article"
+  ],
+  "name": "Data Governance for AI: Why Garbage In Becomes Garbage at Scale",
+  "headline": "Data Governance for AI: Why Garbage In Becomes Garbage at Scale",
+  "image": "https://i.ytimg.com/vi/KdhfGqqqoKk/maxresdefault.jpg",
+  "episodeNumber": 69,
+  "datePublished": "2026-12-21T11:00:00-06:00",
+  "partOfSeries": {
+    "@id": "https://signalroompodcast.com/#podcast",
+    "@type": "PodcastSeries",
+    "name": "The Signal Room",
+    "url": "https://signalroompodcast.com"
+  },
+  "url": "https://signalroompodcast.com/episodes/data-governance-for-ai-paula-reece",
+  "associatedMedia": {
+    "@type": "MediaObject",
+    "contentUrl": "https://www.buzzsprout.com/2550733/episodes/20307799"
+  },
+  "actor": [
+    {
+      "@type": "Person",
+      "name": "Paula Reece",
+      "sameAs": [
+        "https://www.linkedin.com/in/paulasreece",
+        "https://preecedataops.vercel.app/"
+      ]
+    }
+  ],
+  "timeRequired": "PT37M5S",
+  "partOfSeason": {
+    "@type": "PodcastSeason",
+    "seasonNumber": 2
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://chrisjhutchins.com/#person",
+    "name": "Christopher Hutchins"
+  }
+}</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does data governance mean, according to Paula Reece?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Paula Reece describes governance as how an organization talks across its teams: making sure everyone sees the same language and standardizing how the organization wants to run."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Paula Reece's build versus buy guidance for AI tools?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "She says a company with someone who understands how data works and wants to learn can build on platforms that already exist. If it needs a tool quickly, she suggests buying, with a contract that sets the start date, end date and review period."
+      }
+    }
+  ]
+}</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "The Signal Room",
+      "item": "https://signalroompodcast.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Episodes",
+      "item": "https://signalroompodcast.com/episodes"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Data Governance for AI: Why Garbage In Becomes Garbage at Scale",
+      "item": "https://signalroompodcast.com/episodes/data-governance-for-ai-paula-reece"
+    }
+  ]
+}</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://signalroompodcast.com/episodes/data-governance-for-ai-paula-reece#video",
+  "name": "Data Governance for AI: Why Garbage In Becomes Garbage at Scale",
+  "description": "Paula Reece of DataOps by Paula, formerly at Takeda, explains why data governance and master data decide whether AI projects hold up.",
+  "thumbnailUrl": [
+    "https://i.ytimg.com/vi/KdhfGqqqoKk/maxresdefault.jpg"
+  ],
+  "uploadDate": "2026-12-21",
+  "duration": "PT37M6S",
+  "embedUrl": "https://www.youtube.com/embed/KdhfGqqqoKk",
+  "url": "https://signalroompodcast.com/episodes/data-governance-for-ai-paula-reece",
+  "mainEntityOfPage": "https://signalroompodcast.com/episodes/data-governance-for-ai-paula-reece",
+  "isFamilyFriendly": true,
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Signal Room",
+    "url": "https://signalroompodcast.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://signalroompodcast.com/assets/logos/Signal_Room_Cover_FINAL_v2.png"
+    }
+  }
+}</script>
+</head>
+<body>
+  <nav class="nav" id="navbar"><div class="nav-inner"><a href="/" class="nav-brand"><img src="../assets/logos/Signal_Room_Cover_FINAL_v2.png" alt="The Signal Room"><span>The Signal Room</span></a><ul class="nav-links" id="navLinks"><li><a href="/episodes" class="active">Episodes</a></li><li><a href="/articles/">Articles</a></li><li><a href="/guests">Guests</a></li><li><a href="/about">About</a></li><li><a href="https://chrisjhutchins.com/speaking/" target="_blank" rel="noopener" class="nav-cta">Book Chris to Speak</a></li><li><a href="/be-a-guest">Be a Guest</a></li></ul><button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button></div></nav>
+  <section class="episode-hero" style="padding:calc(var(--nav-height) + 1rem) 0 0.5rem;"><div class="container"><span class="section-label">Season 2 &middot; Episode 12</span><h1 style="font-size:clamp(1.6rem,3.5vw,2.4rem);line-height:1.2;">Data Governance for AI: Why Garbage In Becomes Garbage at Scale</h1><p style="color:var(--text-muted);font-size:1.1rem;margin-top:0.5rem;">with <a href="#guest-section" style="color:#6c63ff;text-decoration:none;">Paula Reece</a></p></div></section>
+  <section class="section" style="padding-top:var(--space-lg);"><div class="container"><section id="watch-full-episode" aria-label="Watch the full episode" style="margin-bottom:2rem;"><h2 style="font-size:1.25rem;margin:0 0 0.75rem;">Watch the full episode</h2><div class="episode-video" style="max-width:960px;margin:0 auto 1.5rem;padding:0;position:static;"><div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen frameborder="0" src="https://www.youtube.com/embed/KdhfGqqqoKk?enablejsapi=1" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" title="Data Governance for AI: Why Garbage In Becomes Garbage at Scale"></iframe></div></div></section>
+<section class="episode-chapters">
+  <div class="container">
+    <h2>Episode Chapters</h2>
+    <ul class="chapters-list">
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=0s" target="_blank" rel="noopener"><span class="chapter-time">Welcome to The Signal Room</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=19s" target="_blank" rel="noopener"><span class="chapter-time">The data layer beneath AI</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=69s" target="_blank" rel="noopener"><span class="chapter-time">Paula&#x27;s path and DataOps by Paula</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=184s" target="_blank" rel="noopener"><span class="chapter-time">Governance as shared language</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=307s" target="_blank" rel="noopener"><span class="chapter-time">Master data and human stewardship</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=425s" target="_blank" rel="noopener"><span class="chapter-time">How bad records spread downstream</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=604s" target="_blank" rel="noopener"><span class="chapter-time">Finance and revenue need common definitions</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=776s" target="_blank" rel="noopener"><span class="chapter-time">Designing for scale</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=857s" target="_blank" rel="noopener"><span class="chapter-time">Monitoring drift and bias</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=1093s" target="_blank" rel="noopener"><span class="chapter-time">Missing data and representation</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=1282s" target="_blank" rel="noopener"><span class="chapter-time">Research gaps and precision medicine</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=1477s" target="_blank" rel="noopener"><span class="chapter-time">Understanding women&#x27;s health research</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=1695s" target="_blank" rel="noopener"><span class="chapter-time">Listening to understand</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=1760s" target="_blank" rel="noopener"><span class="chapter-time">Build versus buy</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=1991s" target="_blank" rel="noopener"><span class="chapter-time">What DataOps by Paula can help with</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=2174s" target="_blank" rel="noopener"><span class="chapter-time">Resources and closing</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=KdhfGqqqoKk&amp;t=2221s" target="_blank" rel="noopener"><span class="chapter-time">Beneath the Signal</span></a></li>
+    </ul>
+  </div>
+</section>
+<div class="episode-layout"><div class="episode-main">
+    <div class="episode-info-card" style="max-width:640px;margin:0 auto 1.5rem;background:linear-gradient(135deg,#f8f9fa 0%,#e9ecef 100%);border-radius:12px;padding:1.5rem;border-left:4px solid #1a1a2e;"><div style="display:flex;align-items:center;gap:.75rem;margin-bottom:.75rem;flex-wrap:wrap;"><span style="background:#1a1a2e;color:#fff;padding:.25rem .75rem;border-radius:20px;font-size:.8rem;font-weight:600;">Season 2 &middot; Episode 12</span><span style="color:#666;font-size:.85rem;">December 21, 2026</span><span style="color:#666;font-size:.85rem;">37 min</span></div><div class="episode-listen-row"><span class="episode-listen-label">Listen on:</span><a href="https://podcasts.apple.com/us/podcast/the-signal-room-healthcare-ai-strategy-governance/id1850988366" target="_blank" rel="noopener" class="episode-listen-btn">Apple Podcasts</a><a href="https://open.spotify.com/show/3zUsHNLvnGE90gUaNULucZ" target="_blank" rel="noopener" class="episode-listen-btn">Spotify</a><a href="https://www.buzzsprout.com/2550733/episodes/20307799" target="_blank" rel="noopener" class="episode-listen-btn">Buzzsprout</a></div><p style="margin:0 0 .5rem;font-size:1.2rem;color:#1a1a2e;font-weight:700;">Data Governance for AI: Why Garbage In Becomes Garbage at Scale</p><p style="margin:0 0 1rem;color:#555;font-size:.95rem;font-style:italic;">with Paula Reece &middot; Founder, DataOps by Paula</p><p style="margin:0;color:#444;font-size:.9rem;line-height:1.6;">Everyone wants to talk about the AI on top of the data. Paula Reece works the data governance layer underneath, the part that decides whether any AI project holds up.</p></div>
+    <div class="show-notes-section" style="max-width:800px;margin:1.5rem auto 2rem;padding:2rem;background:#fff;border-radius:12px;border:1px solid #e0e0e0;"><h3 style="margin:0 0 1rem;font-size:1.15rem;color:#1a1a2e;border-bottom:2px solid #1a1a2e;padding-bottom:.5rem;">Show Notes</h3><div style="color:#444;font-size:.95rem;line-height:1.7;"><p>Everyone wants to talk about the AI on top of the data. Paula Reece works the data governance layer underneath, the part that decides whether any AI project holds up.</p><p>Paula Reece of DataOps by Paula joins Chris Hutchins to examine the data foundation beneath AI projects. Her experience includes commercial data governance, master data and AI enablement in biopharma.</p><h2>What We Cover</h2><p>The conversation follows shared definitions and master records into human review, model monitoring, bias and missing data. Paula connects these foundations to the decisions leaders face when building, buying and supporting AI tools.</p><p><em>Quantitative examples and study statistics in the conversation remain attributed to the speaker. They are not presented as independently audited results or as a prediction of the same outcome elsewhere.</em></p><h2>About Paula Reece</h2><p>Paula Reece is a pharma commercial data and AI strategy leader with 10+ years building the data infrastructure that enterprise commercial and clinical decisions depend on. Most recently at Takeda Pharmaceuticals, she owned master data governance, CRM/CLM operations, and AI enablement across five therapeutic areas and 500+ field users — including a self-initiated AI-augmented MDM framework and a real-time competitive intelligence platform built solo on Databricks. She speaks nationally on data governance and machine learning strategy, sits on the University of New Haven&#x27;s Women in Leadership with AI board, and is completing her MS in Data Science at Boston College in August 2026. She operates under the brand DataOps by Paula, focused on helping organizations build the data foundation that makes AI actually work. Connect with her on <a href="https://www.linkedin.com/in/paulasreece" target="_blank" rel="noopener">LinkedIn</a>.</p><h2>Related Resources</h2><ul><li><a href="https://preecedataops.vercel.app/" target="_blank" rel="noopener">DataOps by Paula</a></li><li><a href="https://www.linkedin.com/in/paulasreece" target="_blank" rel="noopener">Paula Reece on LinkedIn</a></li><li>Related episode: <a href="/episodes/data-quality-ai-strategy">Data Quality &amp; AI Strategy</a></li><li>Related topic: <a href="/topics/healthcare-data-security">Data Quality &amp; Security</a></li></ul></div></div>
+  </div><div class="episode-sidebar" id="guest-section"><div class="sidebar-card"><h4>Guest</h4><div class="sidebar-guest"><img alt="Paula Reece" src="../assets/guests/paula-reece.jpg"/><div class="sidebar-guest-info"><h3>Paula Reece</h3><p>Founder, DataOps by Paula</p><a href="https://www.linkedin.com/in/paulasreece" class="sidebar-guest-linkedin" target="_blank" rel="noopener">LinkedIn Profile</a></div></div></div><div class="sidebar-card sidebar-follow-card"><h4>Follow the Show</h4><p>Never miss an episode.</p><div class="sidebar-follow-links"><a href="https://open.spotify.com/show/3zUsHNLvnGE90gUaNULucZ" class="sidebar-follow-btn spotify" target="_blank" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/us/podcast/the-signal-room-healthcare-ai-strategy-governance/id1850988366" class="sidebar-follow-btn apple" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://www.youtube.com/@SignalRoomPodcast?sub_confirmation=1" class="sidebar-follow-btn youtube" target="_blank" rel="noopener">YouTube</a></div></div></div></div>
+        <!-- engagement:start -->
+<section class="section episode-next" aria-labelledby="keep-listening-title" style="padding-top:var(--space-lg);">
+  <div class="container" style="max-width:960px;">
+    <h2 id="keep-listening-title" style="margin-bottom:1rem;">Keep listening</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;margin-bottom:2rem;"><a href="/episodes/data-quality-ai-strategy" data-engage="related-episode" style="display:block;text-decoration:none;color:var(--navy,#1A1A2E);"><img src="https://img.youtube.com/vi/NGBbYZSdcLs/maxresdefault.jpg" alt="Data Quality and AI Strategy: The Rising Cost of Ignoring Data Governance" loading="lazy" decoding="async" width="1280" height="720" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block;margin-bottom:.6rem;"><span style="font-weight:700;font-size:.95rem;line-height:1.35;">Data Quality and AI Strategy: The Rising Cost of Ignoring Data Governance</span></a><a href="/episodes/health-data-interoperability-patient-records" data-engage="related-episode" style="display:block;text-decoration:none;color:var(--navy,#1A1A2E);"><img src="https://i.ytimg.com/vi/L2FOqRIDte0/maxresdefault.jpg" alt="Health Data Interoperability: The Patient Is Not the Integration Layer" loading="lazy" decoding="async" width="1280" height="720" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block;margin-bottom:.6rem;"><span style="font-weight:700;font-size:.95rem;line-height:1.35;">Health Data Interoperability: The Patient Is Not the Integration Layer</span></a><a href="/episodes/health-data-bias-trustworthy-ai" data-engage="related-episode" style="display:block;text-decoration:none;color:var(--navy,#1A1A2E);"><img src="https://signalroompodcast.com/assets/episode-thumbnails/ep53-lisa-marceau.jpg" alt="Who Gets Counted in Health Data?" loading="lazy" decoding="async" width="1280" height="720" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block;margin-bottom:.6rem;"><span style="font-weight:700;font-size:.95rem;line-height:1.35;">Who Gets Counted in Health Data?</span></a></div>
+    <p style="margin:0 0 2rem;"><a href="/episodes" data-engage="all-episodes" style="font-weight:700;">Browse all episodes</a> &middot; <a href="https://www.youtube.com/@SignalRoomPodcast?sub_confirmation=1" target="_blank" rel="noopener" data-engage="youtube-subscribe" style="font-weight:700;">Subscribe on YouTube</a></p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem;">
+      <div style="background:#F4F1F7;border-radius:12px;padding:1.5rem;">
+        <span class="section-label">For health system leaders</span>
+        <h3 style="margin:.4rem 0 .6rem;font-size:1.15rem;">Is your data ready for AI?</h3>
+        <p style="margin:0 0 1rem;color:#4A4458;">Hutchins Data Strategy Consultants helps health systems identify gaps, prioritize investments, and define what an AI initiative needs before implementation.</p>
+        <a href="https://hutchinsdatastrategy.com/services/ai-and-data-readiness?utm_source=signalroompodcast.com&amp;utm_medium=referral&amp;utm_campaign=episode-offer&amp;utm_content=data-governance-for-ai-paula-reece" class="btn btn-primary" target="_blank" rel="noopener" data-engage="hdsc-offer">See AI and data readiness consulting</a>
+      </div>
+      <div style="background:#F4F1F7;border-radius:12px;padding:1.5rem;">
+        <span class="section-label">Your Screen Test</span>
+        <h3 style="margin:.4rem 0 .6rem;font-size:1.15rem;">Ever thought about hosting your own show?</h3>
+        <p style="margin:0 0 1rem;color:#4A4458;">Try the host chair before you commit: two private coaching sessions, live production, and a finished 10 to 15 minute pilot episode for $299.</p>
+        <a href="/your-screen-test" class="btn btn-primary" data-engage="screen-test">See how Your Screen Test works</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- engagement:end -->
+<aside aria-label="Book mentioned in this episode" style="max-width:800px;margin:1.5rem auto;padding:1.25rem;background:#F4F1F7;border-radius:12px;"><p><strong>Book mentioned: Beneath the Signal</strong> by Christopher Hutchins. <a href="https://chrisjhutchins.com/book/?utm_source=signalroompodcast&amp;utm_medium=referral&amp;utm_campaign=beneath_the_signal&amp;utm_content=episode" data-book-link="episode">Explore the book and editions</a></p></aside>
+    <section class="episode-transcript" style="max-width:800px;margin:2.5rem auto 0;padding:1.75rem 2rem;background:#F4F1F7;border-radius:12px;border:1px solid #E0DBE5;"><details><summary style="cursor:pointer;font-size:1rem;font-weight:700;color:#1A1A2E;padding:0.25rem 0;list-style:none;display:flex;align-items:center;gap:0.75rem;"><span style="display:inline-flex;align-items:center;justify-content:center;width:1.5rem;height:1.5rem;background:#6C5CE7;border-radius:50%;color:#fff;font-size:0.65rem;flex-shrink:0;">&#9654;</span>Full Episode Transcript</summary><div class="transcript-body" style="margin-top:1.25rem;border-top:1px solid #E0DBE5;padding-top:1.25rem;color:#4A4458;font-size:0.925rem;line-height:1.85;max-height:560px;overflow-y:auto;padding-right:0.5rem;">
+<p><strong>Chris Hutchins:</strong> Welcome back to the Signal Room. I'm Chris Hutchins. Quick thing before we start, I wrote a book. It's called Beneath the Signal, and it's about the human work behind trusted data and responsible AI in healthcare. Search Beneath the Signal on Amazon now and pick up your copy. Okay, here's our episode. Everyone wants to talk about the AI sitting on top of the model, the dashboard, the agent. My guest today works the layer underneath. The one that decides whether any of it holds up. Paula Reece spent more than a decade building the data infrastructure that enterprise decisions depend on. Most recently at Takeda, where she owned master data governance and AI enablement across five therapeutic areas and more than 500 field users, including an AI augmented master data framework she built herself.</p>
+<p>She now runs DataOps by Paula. And I just want to say, first of all, congratulations and welcome to the show, Paula.</p>
+<p><strong>Paula Reece:</strong> Thank you so much, Chris. I'm happy to be here with you.</p>
+<p><strong>Chris Hutchins:</strong> So before we kind of get into the data, I would love to hear a little bit more about you and what led you to create the company that you're working in now.</p>
+<p><strong>Paula Reece:</strong> Sure. So my background pretty much sits at the intersection of business, data, and technology. You know, I've spent much of my career translating businesses into MDM, governance, CRM, enterprise data capabilities while partnering with various IT groups, data science, of course, field, excellence at commercials, medical affairs. So I, you know, pretty much take those solutions and I design them, I implement them, I operationalize them. So I tend to come from you know environments to where I take a business problem or an emerging capability and I help to create the structure, ownership, and processes around it. and make sure that's also at scale, something that most people kind of forget about when they're creating things.</p>
+<p>Make sure that you can, you know, not just look at it from today, but that five years from now you're thinking about what it's gonna look like and how it's gonna operate. And, you know, I went back and got my data science degree because technology is changing. I want to change with it. So that's pretty much kind of where I where I am today. And I'm working with DataOps by Paula because had a change, something unexpected. We don't necessarily stay in the unexpected we again, just like I do with my data. I take it to scale. Where can I go from here? You know, and how can I progress from where I sit today five years from now, ten years from now?</p>
+<p><strong>Chris Hutchins:</strong> I love that. It people tend to gloss over when you talk about the in an organization, you know, when you talk about governance, and it's just I think it's a legacy kind of an impact of some premature stuff that people, organizations may have been doing. I'd be curious to hear your thoughts about that too, because I think organizations go through fits and starts typically, at least the ones that I've been a part of. But has that been your observation as well?</p>
+<p><strong>Paula Reece:</strong> Absolutely. A lot of companies think that, oh, governance is a thing of the past, but what they don't really realize is that it's just how you want to talk across your organization. That's pretty much what governance is. It's how do we want to talk to each other? How do we want to make sure that everything we're all seeing the same language? That's pretty much what governance is. It's the standardization of how our organization wants to run.</p>
+<p><strong>Chris Hutchins:</strong> So it's really how we talk to each other about the data.</p>
+<p><strong>Paula Reece:</strong> Mm-hmm. Pretty much.</p>
+<p><strong>Chris Hutchins:</strong> People hear governance, they equate it to control.</p>
+<p><strong>Paula Reece:</strong> They do.</p>
+<p><strong>Chris Hutchins:</strong> You know, it's basically, oh, the governance team's gonna come in, they're gonna tell us, the subject matter experts, how we should interpret our data. Yeah, I don't like that. That's I've seen it and heard those comments so many times. I'm sure you have</p>
+<p><strong>Paula Reece:</strong> too. Absolutely. They think that you're trying to know you're trying to gatekeep, you're trying to stall innovation, you're trying to make sure that you know it's done a certain way. No, it's we all come together, we all decide how we want our organization to be defined and how we want to talk to each other cross-functionally. Because if we're all saying different things, if nobody knows what ERP means, and it means different things to marketing or to finance, then how can we move together as an organization if we all have different metrics that we're trying to calculate and you know, compete against? It's just like I said, it's just a matter of making sure that we all understand what we're working towards and what we're doing that together.</p>
+<p>That's pretty much what governance is.</p>
+<p><strong>Chris Hutchins:</strong> That's beautiful. Let's take that a step further now and just kind of connect it. So we when you talk about master data management with real humans in it, as data stewards, it's not just a model. So tell me a little bit about what that kind of governance looks like that survives an audit. What does that look like and why do so many organizations skip it?</p>
+<p><strong>Paula Reece:</strong> That's a good, that's a very good question. So, pretty much like when you talk about MDM and data governance, it it's the core of your organization because you're gonna come in, you're gonna define what that you know core master record or ID is. You're gonna define how we want that one record to kind of go across the organization. Now, where the data stewardship comes in, once we define what that one record is going to be and what it looks like, we got to make sure it doesn't turn. We got to make sure it stays the same. So anytime a new organization comes in, or anytime new data comes in, we have to make sure that one record is aligned across each of those dashboards, each of those downstream systems that's going to consume that that record for us because the MDM is upstream from a lot of organizations, a lot of organizations within a company.</p>
+<p>So, in order to make sure that record remains the same, we gotta kind of govern that data. We gotta look at that data every day, we got to make sure that it's compliant, any of the information that we do come in from other sources, that we're turning it back out to our downstream consumers in that same record that we established, which is why governance is so important across the system. Why a lot of companies avoid it is because they think that a machine can actually make that determination for you, or they skip it because they haven't gone through the governance process to even know what they want that commonality across the organization to be.</p>
+<p>So it's a couple reasons. A lot of MDM and governance goes into your data quality, meaning that you know your different systems need to talk to each other, need to talk to each other the same way. Because again, if you want metrics, if you want IC to kind of be correct, then you're gonna have to make sure that you have a commonality and you have a good data backbone. MDM and your data stewardship is gonna do that for you.</p>
+<p><strong>Chris Hutchins:</strong> Why does data have to behave before it powers a dashboard or a model? And how do downstream models inherit bad or unlabeled data.</p>
+<p><strong>Paula Reece:</strong> Absolutely. So I can give you just a pure example. You have you know two HCPs in the system. I like to pick HCPs because I know HCP data very well, healthcare. So you have one where they have a high IC record, they have a current license and information. You have another record that comes in and it has the older data and it has the newer address attached to it. So two different scenarios. If you have an AI component upon that particular record, and they make the recommendation to merge these two HCPs together, they could be the same record, they could not be the same record.</p>
+<p>If you don't have a human in the loop, who's going to actually review that? Secondly, at what point do you want a human to kind of come in and review that particular record? And this is where your garbage in, garbage out comes in. If you have, say, 40 different of those records that's across different metrics, like I said, I see incentive comp, you may have your licensing information for compliance or transparency, you have address, old address, new address, different addresses to different states need to be measured at different points. So, you know, if you're not measuring those particular records accordingly, but you just want to have the AI come kind of make that decision for you, how is it gonna know which one to choose?</p>
+<p>Which is why you want to kind of have that human in the loop. And all those records need at some point to be cleaned up. That's where your data quality comes in. Where is the records coming from? This is where your data quality kind of kind of comes into the play. Where are these different records coming from? How are they? Are they being web generated? Are you coming in from your various sources, meaning they're sending in your garbage data? You kind of got to track down that information before you ever have that AI come in and make that recommendation. And if you don't have human in the loop, the AI is gonna make that determination for you.</p>
+<p>Again, MDM is upstream, downstream, all your systems are now going to be calculating bad information. People wonder why the data analytics isn't correct.</p>
+<p><strong>Chris Hutchins:</strong> I want to talk about a specific type of use case that I've that I've seen kind of has that highlights talking the same language challenge. And I'm sure you've seen this repeatedly. I think one of the biggest overlapping areas that I see this most often is finance and revenue cycle. And there's there's two different perspectives that oftentimes have a definition in it in a tag that means something to finance that means something different to someone in revenue cycle. And the reality is that they're most often than not, they're talking about the right thing, but they're using different language.</p>
+<p><strong>Paula Reece:</strong> Yeah. They do, they have different tags, meaning that let's just say docile, meaning that how many how important is this particular HCP or HCO to finance or to revenue? Revenue may have it as, well, they only order a lot once or twice a year, but that volume we can calculate we can count on year after year. Where finance is like, well, we have people who order the same value, but they order throughout the year. How do you label that particular downside number? One, two, three, or four. I'm pretty sure finance is gonna label it one number and then revenue is gonna label that a different number.</p>
+<p>But unless you kind of define that, we're going back to governance, how we want to establish what we call a good customer, we have common language, like common language across, you're gonna struggle with just labeling docile numbers for a particular HCP or HCO. Exactly. But this is where, you know, the backbone or that hidden data piece where your MDM professionals, your data stewardship comes in. Like we see that day in and day out. We see everybody's data, we know the inconsistencies and we know the commonalities between your data. We know what should be named, you know. We know what a HCP should be named. We know what address is actually correct.</p>
+<p>We actually work with vendors who want to call and make sure that particular address is the most up to date. Now, what comes what really comes into the challenges is when you have data analytics who may look at cycles on a 12 to 24 month cycle, or they're looking on a six-month cycle, et cetera. But that information is gonna change over time. So we in MDM need to make sure that we're working with our IT professionals. Sorry, and this might be using the background. We're working with our IT professionals to make sure that information, that lineage, is there for our data analytics team to actually work with.</p>
+<p>Data analytics will say, hey, MDM, what happened in this particular record? Why it doesn't look the same? And I'm gonna go to my IT professionals, I'm gonna go to my data warehouse, and I'm like, hey, I need to query the language. I mean, I need to query this particular query this particular address to make sure that it's okay. So when that we're always in between the business and IT to make sure that information, again, is seamless for all our different stakeholders because everybody's gonna have their own metric that they're trying to work against. Finance is gonna have a different cycle than revenue, revenue is gonna have a different cycle than sales, etc.</p>
+<p><strong>Chris Hutchins:</strong> Okay. I want to talk about your path just for a minute because the perspectives I think are really, really important. Pharma commercial data governance at Takeda, for example, five therapeutic areas, five hundred field users, what did that teach you about what breaks at scale?</p>
+<p><strong>Paula Reece:</strong> Yeah, absolutely. So when you think about, you know, scaling, it's the decisions that you make today are going to live years and years from now. So I can do like just take a if we take AI, if you do an AI use case and you say, hey, do we build this or do we buy it? Meaning that if I buy it, that's typically a short-term solution because I'm gonna constantly be paying that vendor to manage it for me. But if I build it and I build it in the fact that not only can you know GI use this, but oncology can also use this. Oncology may be building their use case.</p>
+<p>They may not even have a use case yet, but GI does. So if you build it to where you can add to it, you can actually make it perform for more than just one single user, then you're scaling it for the business. You're allowing that particular tool, or you take that one use case and you're making that tool to grow even more.</p>
+<p><strong>Chris Hutchins:</strong> So you talk about your perspective on drift and bias in particular as well, because once a model is running, errors may actually be happening and no one's detecting them or to even be think about what they should do to retrain them. Because where should AI surface something for a human to review rather than decide on its own? And how is it different because of the way that AI is being used and is progressing than how people typically you know, from a legacy standpoint, have thought about it?</p>
+<p><strong>Paula Reece:</strong> Yeah, I'm actually gonna give you statistics first. So 75% of most pharma companies is incorporating AI into their everyday workflows.</p>
+<p><strong>Chris Hutchins:</strong> Right.</p>
+<p><strong>Paula Reece:</strong> Only 42% are actually seeing a return of their investment. So when you think about that, that's not technology alone. That's implementation and that's usage. So when you talk about drift first versus bias, do they actually understand the algorithms that they're implementing? Do they actually understand the thought process, the logic behind how that actual model was built? Until you know those two, you can never ever address drift versus bias. A bias can be that a data came in and it was wrong, but because you never actually caught it at the entry, it now lives and proliferates in your system. So when you go back to look at that one particular metrics, it has now blown and it's have remembered that particular bias.</p>
+<p>Even when you, if you don't address it, even when you go to redo that model or correct that operating model, if you haven't corrected that bias, meaning that incorrect information is just not gonna live in your information forever. Now, when it comes to drifts, that means that that model just off is it just completely switched from its initial original intent into it's what it's intending to do today. That often comes from setting and forget it. You cannot set and forget a model. There comes it's like any other FCC life cycle. It comes to a point you have to go in, it comes to operation. You have to look and see, is it still doing what I thought it would I set it to do from day one, day 10, 45, 180, 365, etc.</p>
+<p>You're gonna have to make sure you continually monitor what that model is doing in that output. Go back and check, do redo the same model. If you already, if you have that code, you can do the code, you can just take that code, lift and shift off the what your data actually looks like today. Once you do that, see if that output is the same. Thus, those are the kind of checks that I think most people don't realize in this world of AI because they think it's just said it and forget it, and then it's magic, just gonna magically give me whatever I want. It's not.</p>
+<p>And if your data is incorrect, you're creating different biases that just gonna live within your system until you actually address them.</p>
+<p><strong>Chris Hutchins:</strong> Yeah, and I think there's this other piece of it that tends to get glossed over too, and it it's it's what's the what's missing. And that I think is gonna become increasingly more important. And I know you have you know a lot of experience in different health organizations, but also in in different regions, and there's there's things that are characteristic of particular population centers that are not of an adjacent one, even many times. Talk a little bit about that, because I mean we're talking about things that are unintended. I mean, no one's saying, hey, we should include exclude this cohort of people. No, it's just that people make decisions you know for them for themselves within a particular region.</p>
+<p>Maybe their employer has a specific insurance plan, so they go to this set of doctors, all these different nuanced things, all these things contribute to the potential for bias to be there, whether it's data present or data absent.</p>
+<p><strong>Paula Reece:</strong> Yeah, missingness in your data is it's funny because we talk about that quite a bit in my data science program. So let's just say we have you know two different patients. Demographics can be 40 to 50, one say a male and Caucasian, white. We have another same thing, 40 to 50 female white. We have another one, 40 to 50 male black. If you're looking for a particular case study, you're looking for particular demographics. Let's say you don't have race, and it you just can't input that particular information, meaning that it's missing because maybe your study didn't capture it, maybe the patient opted out. Do you just input that information in there?</p>
+<p>Let's just say you're missing an age group and you're looking for a particular age group, 40 to 50. You just lost out on three patients. But if you have the say the algorithm put it in, they may miscalculate a particular age group that you actually need. And now your data is now creating a bias, it's now creating a misrepresentation of what's actually there. So missingness in a data set is very important thing. It's something that especially we in the US have to really deal with. We have to be very mindful of how we actually input or just fill in missing information because missingness can it can be a real problem, especially in healthcare, when we're trying to treat you know rare or specific areas, specific diseases.</p>
+<p>We have to be very cognizant about how we handle the the missingness and how we input that particular information in when it's not there.</p>
+<p><strong>Chris Hutchins:</strong> I think this problem has persisted in research for a very, very long time, particularly when you're dealing with very uncommon types of conditions. And you know, I recall a dermatologist I worked with at one point who was using some research data that my team had gotten access to a platform and just kind of set it all up so that they could actually use it to identify cohorts. But the challenge with the the local cohort that was really based in a particular marketplace for one single health system, it just had limited numbers of people who had these particular conditions. And so there was a lot of value in the data for him to understand his own patient population.</p>
+<p>But from a research standpoint, he's also an educator and also is trying to advance medicine, not having access to a statistically significant cohort. What that number is for different things is probably very it probably varies a lot. I imagine you have some some definitions that you have applied historically to certain conditions where, yeah, we're underrepresented in this area. A lot of numbers, but there's gaps. Talk a little bit about that, because I don't think that often enough that's something that's understood when organizations are trying to enable research that are maybe not as seasoned as you would hope that they could be to be doing medical research.</p>
+<p><strong>Paula Reece:</strong> Yeah, it's a really interesting phenomenon that we're kind of going through right now because we talk a lot about precision medicine, we talk a lot about you know targeted medicine, but our infrastructure doesn't really do that. And I can tell you from like I just did my I did a natural languaging process trying to find uterine fibroids. Uterine fibroids affects historically black women more than it does white women or any other race in the US. So just doing a just trying to find various articles via natural language or processing, and you use keyword search, you use different, different ways to kind of find back those particular research articles.</p>
+<p>Now, what's interesting is that we can find a lot of articles on black women, it makes sense because we're, you know, disapport disproportionately affected by the particular area. That doesn't mean that other demographics, other races in the U.S. isn't affected by it. But what we what the gap was that there's no causality between the two. There's no higher level research or there's no targeted study to say, hey, what are particular traits within, let's just say white women that black women may or may not have. There's just the singular studies between the two, but never kind of connecting the dots as to the why. That I think is where we get to when we talk about precision medicine.</p>
+<p>We were talking about different areas of research. We have to like look at causality and inferences and trying to figure out the similarities as well as the difference between the two. I think we're really great at differences, but we're narrowly not that great at similarities and trying to figure out where those lines cross and where the intersection of medicine actually needs to be.</p>
+<p><strong>Chris Hutchins:</strong> Yeah, and it's interesting because we tend to get to levels much lower than where really where there's some foundational issues that actually have set things up. And what I mean, I'm sure you know more about this than I do, but historically, medical research well, less so maybe, but but definitely medical education has historically been developed and it's evolved some, but still based on primarily the male anatomy.</p>
+<p><strong>Paula Reece:</strong> Yeah.</p>
+<p><strong>Chris Hutchins:</strong> Right? So we're not talking about you know where somebody came from, what religion they are. We're talking about as basic as male versus female, and I don't mean this to stir up anything here, but let me just let me just be clear what I mean. Biological from birth. That's what we're talking about. That's where there are some differences that are legitimate if we don't pay attention to it. There's certain treatments you don't put into a biological male that you would prescribe for a biological female and vice versa. But it's really at that core level, I think we've just allowed ourselves to get pushed down a rabbit hole that we if we think back to the beginning, say, wait a second, isn't it about individuals and safety and health?</p>
+<p><strong>Paula Reece:</strong> Yes. I am not a physician, I'm just a researcher that kind of looks at all this particular information and metrics. So when you talk about like, let's just use menopause, every female in the in the world goes through that at some point in your life. And you try to go to your doctor and you ask them, hey, when does menopause start? You get the gamut of a response. And even like our research doesn't really fully understand the process that every female in the world goes through. It's craziness. Like we are so advanced, but we cannot help. Females, every mother, every auntie, every sister understand the biological changes in their body.</p>
+<p>What kind of medications that they need, if they do need medications, what supplements, what you know, vitamins, hormone replacement. Like, oh my gosh, Chris, it is amazing to try to look at those researches today, when they actually started, because it didn't start that long ago. Trust and believe they did not. And then also trying to have that conversation with your physician to understand what you need and what your body is going through. You'd be surprised how many women are just kind of, I won't say cast aside, but left to their own devices to figure out what works best for them. When again, every female in the world is going to go through this if they live long enough.</p>
+<p><strong>Chris Hutchins:</strong> Right.</p>
+<p><strong>Paula Reece:</strong> It's craziness.</p>
+<p><strong>Chris Hutchins:</strong> Yeah, and it's it's just one of those things that I like. I just hope that at some point we can just think about medicine in the way that we should think about it. And it's really about human beings, flat out. I mean,</p>
+<p><strong>Paula Reece:</strong> it really is.</p>
+<p><strong>Chris Hutchins:</strong> We we focus too much on the on the differences, and I'm gonna be able to say it's not sometimes just nuance and it's you know, you can't talk to each other properly, or don't use the same terminology, like you've already mentioned.</p>
+<p><strong>Paula Reece:</strong> Yeah.</p>
+<p><strong>Chris Hutchins:</strong> But at the core, the Hippocratic Oath is taken for anybody that's getting out of medical school. And it's universal, it doesn't matter what part of the world you're even in.</p>
+<p><strong>Paula Reece:</strong> Exactly. First</p>
+<p><strong>Chris Hutchins:</strong> do no harm. That's what everyone agrees to who goes into the practice of medicine. And let's just, you know, make let's start there. Then the other piece of it is just remember they call it practice for a reason because it's an evolving science. And there's a lot of decisions that you and I might make. We might have the exact same profile as a person who has this condition, this age, these comorbidities, these exercise habits or lack thereof, this diet. We might look we could be twins.</p>
+<p><strong>Paula Reece:</strong> Yes.</p>
+<p><strong>Chris Hutchins:</strong> And get completely different outcomes from us from the same treatment.</p>
+<p><strong>Paula Reece:</strong> Yes. Yes, and this is where, you know, I I would love to see technology kind of help fill in those gaps. When I say technology, the data behind it. Data is a product. Everything we do now these days is tracked or is calculated. So why not use that to make our lives better, right? I mean, that's the crux of it. Like you said so many different people share different commonalities, different symptoms, but what are we doing about that? How are we researching it to make that the medicine better today and making people's lives better today? It's not just a main, you know, a way to monetize, but let's do something with it a little bit better because the technology is there right now.</p>
+<p><strong>Chris Hutchins:</strong> That's</p>
+<p><strong>Paula Reece:</strong> a good thing, you know, that's a really good thing. Like it's so many different people, like like you were saying, just look at everything that makes us different. Going back to just that causal and that inference analysis, there's so many things that make us the same and similar.</p>
+<p><strong>Chris Hutchins:</strong> Yeah.</p>
+<p><strong>Paula Reece:</strong> How do we take change of lens a little bit? You know, flip it, and let's look at that, you know, like you were saying. Most people just want to be happy and healthy and you know, show up to for their families and you know, feed their families, have be able to afford gas, you know, things like that. So the things that just make us the same and similar, it comes down to communication, but not just listening to hear, but listening to understand, you know, listening to make sure that I understand your perspective, I understand where you're coming from. Because for a person like me, it's a data point.</p>
+<p>And you take that data point and you make something of it, you don't just try to make money off of it.</p>
+<p><strong>Chris Hutchins:</strong> For a small pharma or hospital data supplier that can't run their own models, what's your honest build versus buy guidance? So you mentioned the build versus buy, and I think it's important because people they leave certain things out of the calculation when they make the assumption that they can build it themselves. But you know what would you tell people to be how they should be thinking about that?</p>
+<p><strong>Paula Reece:</strong> Absolutely. This is a great question because if if they have someone like a data architecture or an architect, sorry, they have someone a data architect there, and they have someone that can build it, meaning that it's low cost, you have all these AI tools, open a claw. Claw has a whole platform, they have a whole program that you can actually use that you know your data architect, or even your they don't even have to be a true data professional, they just have to have a core understanding of how data operates. And they want to go through that particular program and they want to learn something, they want to build it themselves, that the company doesn't have to pay thousands of dollars to maintain or purchase.</p>
+<p>Like they can definitely build that themselves using the various platforms that are already out there and existing. It takes a level of curiosity, it does take a level of understanding. You have to understand how data works. I'm not gonna say that you're gonna go from, and I'm not gonna pick a profession, but you're just gonna go from the couch to you know, running a marathon. I'll use that as an example. But I</p>
+<p><strong>Chris Hutchins:</strong> don't think that would work out so well.</p>
+<p><strong>Paula Reece:</strong> It does take the brace level understanding what to do, you know what I'm saying? And then when it comes to buying it, think about how soon do you need it, number one. If you're a new, a smaller company and you have a great product and you don't have the time for someone to go and learn something, you need to turn it around pretty quickly. I would say you probably need to buy it. And then as you as you're scaling that and as you know those renewals are gonna come up, make sure that contract in the SOW's client is ironclad, meaning that you have a set end date and you have a set start date, you have a set review period as to when you're actually going to continue that particular project or tool.</p>
+<p>So if you need it pretty fast, I would say that there's a buy period. But if you're just kind of exploring, you're trying to look and grow what's possible, use the skill set that you already have within your organization. You will be surprised what you actually get. People are hungry to understand, people are hungry to actually apply. Kind of goes with that the communication piece. Let people know what you're trying to do from an organization standpoint. Don't just, you know, push things down their throat or buy this AI tool and nobody's trained in using it. We go back to that 42% where people don't even know that the tool is there, even if it's there, they don't know how to use it.</p>
+<p>Do you know, like, and then it comes to these regulatory boards, they're trying to figure out did you train the people who are making who's you know approving these AI bots and you know agents that you've now purchased? Are they trained in this or are they just pushing a button? Do they understand what they're actually pushing a button for? So when it comes to build versus buy, definitely do a thorough understanding as to what it's gonna take to implement it, how am I gonna train the people, and then how am I gonna support it long term?</p>
+<p><strong>Chris Hutchins:</strong> No, I love that. That's great guidance. let's take a look at the crystal ball for a little bit. where is this heading from your perspective? And what are you building with DataOps by Paula? And you know, tell us a little bit about what you're expecting to see over the next year or so, and maybe talk a little bit. I'd like just to hear a little bit for the for the audience's benefit, what are some of the things that they should call you for?</p>
+<p><strong>Paula Reece:</strong> Absolutely. Call me for anything that you know you need a consultant to kind of come in and give you a thorough review as to where you stand. You may want to scale a particular area, you may have inconsistency in your data stewardship operation, and you want someone to kind of understand where our gaps are, where do we need to make a more efficient change in our operating model? How do we manage our living documents? Do we have living documents? Are we still using static documents, etc.? So things like that, I can definitely help kind of highlight some of those operational inconsistencies, whether it's small or large, or you're a startup.</p>
+<p>You may have like you may not even know where to start when it comes to operating a commercial or an MDM or even a data stewardship shop. So definitely give me a call. I can create a living document for you that you can kind of take and you can use. I can also kind of just help with determining what tool should we be using, what tool should we be buying, what's good and worse is versus bad. I probably use every MDM tool that's kind of out there. I can give you the the analysis short and long of what's good and what's bad. But back to like where I see myself in a year.</p>
+<p>I am doing lots of interviews right now. I'm very strategic though, where my next steps are. I want to go someplace that I can actually give true value, like that's where I am right now. Have a lot of experience. I have this data science degree that I just finished. I have a lot of information. I just want to be a value. I don't want to be a number, but I want to be about a value. So just kind of looking to see where that, you know, kind of goes into what organization that may go into. Another thing that, you know, I am out applying and just looking at how various organizations interact with the candidate, kind of understand what is this ATS system?</p>
+<p>How is it scoring different candidates? How can it be scored better? What's the algorithm behind it? Kind of building my maybe let's build my own tool to kind of help, you know, show a different journey of it, a candidate to what kind of experience have they had, where can they, you know, what capabilities that they have, what transferable skills do they have to where this particular position may, they may not have everything that's checked off right now, but based upon a predictive algorithm, can we actually predict that this candidate would be good for this position, yes or no? So just taking a different lens on a one, two, three, four, five ATS score, but kind of actually building a profile of a candidate that may have the capabilities to scale into a different position.</p>
+<p><strong>Chris Hutchins:</strong> So I'll make sure that you have everything you need in the show notes to be able to reach out to Paula and you'll be able to get to her materials and websites and know how to get in touch with her. And again, Paula, thank you. I look so forward to this, and you were amazing. I just I can't thank you enough, and I'm excited for everyone to hear the podcast. And I also can't wait to hear what's next. So definitely stay in touch and let's make sure we keep each other informed of what's going on.</p>
+<p><strong>Paula Reece:</strong> Thank you, Chris. This is a great time.</p>
+<p><strong>Chris Hutchins:</strong> Thank you to the audience. That's gonna do it for this episode of the Signal Room. I look forward to seeing you next time. In the meantime, don't forget to like, subscribe, comment, definitely go to Apple and leave us a review on the site for the Signal Room. And I'll talk to you next time.</p>
+</div></details></section>
+  </div></section>
+  <section class="section"><div class="container"><div class="newsletter-cta"><h2>The AI Health Pulse</h2><p>Weekly healthcare AI intelligence, written for leaders making real decisions. No hype, no filler, just the signal.</p><div class="newsletter-form" style="justify-content: center;"><a href="https://aihealthpulse.beehiiv.com/?modal=signup" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Subscribe to The AI Health Pulse</a></div></div></div></section>
+  <!-- SR-NEWSLETTER-SIGNUP -->
+  <section class="newsletter-signup-section" aria-labelledby="newsletter-signup-title">
+    <div class="container">
+      <div class="newsletter-signup-card">
+        <span class="section-label">The AI Health Pulse</span>
+        <h2 id="newsletter-signup-title">Get the weekly healthcare AI newsletter</h2>
+        <p>Weekly newsletter for healthcare executives on AI strategy, regulation, and operational reality.</p>
+        <form class="newsletter-signup" data-newsletter-signup data-campaign="episode" novalidate>
+          <label class="newsletter-signup__label" for="newsletter-email">Email address</label>
+          <div class="newsletter-signup__row">
+            <input id="newsletter-email" class="newsletter-signup__input" type="email" name="email" placeholder="you@organization.com" autocomplete="email" required>
+            <input class="newsletter-signup__hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="btn btn-primary newsletter-signup__button" type="submit">Subscribe</button>
+          </div>
+          <p class="newsletter-signup__status" data-newsletter-status role="status" aria-live="polite"></p>
+          <noscript><p class="newsletter-signup__fine"><a href="https://aihealthpulse.beehiiv.com/subscribe?utm_source=signalroompodcast.com&amp;utm_medium=site-form-fallback" target="_blank" rel="noopener">Subscribe on the newsletter page</a></p></noscript>
+        </form>
+        <p class="newsletter-signup__fine">Free. Unsubscribe any time.</p>
+      </div>
+    </div>
+  </section>
+  <script src="/js/newsletter-signup.js" defer></script>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="/assets/logos/Signal_Room_Cover_FINAL_v2.png" alt="The Signal Room" width="48" height="48">
+          <p>Leadership, ethics, and innovation in healthcare AI, amplified. A production of Hutchins Data Strategy Consultants.</p>
+        </div>
+        <div>
+          <h4>Podcast</h4>
+          <ul class="footer-links">
+            <li><a href="/episodes">All Episodes</a></li>
+            <li><a href="/articles/">Articles</a></li>
+            <li><a href="/guests">Guests</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/be-a-guest">Be a Guest</a></li>
+            <li><a href="/sponsor">Sponsor the Show</a></li>
+            <li><a href="/faq">FAQ</a></li><li><a href="/your-screen-test">Your Screen Test</a></li><li><a href="/contact">Contact</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Listen &amp; Watch</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.youtube.com/@SignalRoomPodcast" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://podcasts.apple.com/us/podcast/the-signal-room-healthcare-ai-strategy-governance/id1850988366" target="_blank" rel="noopener">Apple Podcasts</a></li>
+            <li><a href="https://open.spotify.com/show/3zUsHNLvnGE90gUaNULucZ" target="_blank" rel="noopener">Spotify</a></li>
+            <li><a href="https://music.amazon.com/podcasts/776b3a30-dc76-400d-a6ca-9f11f6cb15ab/the-signal-room-healthcare-ai-strategy-governance" target="_blank" rel="noopener">Amazon Music</a></li>
+            <li><a href="https://www.iheart.com/podcast/269-the-signal-room-healthcare-305174135/" target="_blank" rel="noopener">iHeartRadio</a></li>
+            <li><a href="https://www.pandora.com/podcast/the-signal-room-healthcare-ai-strategy-and-governance/PC:1001117115" target="_blank" rel="noopener">Pandora</a></li>
+            <li><a href="https://www.audible.com/podcast/The-Signal-Room-AI-in-Healthcare-Strategy-Governance-Ethical-Leadership/B0FZVY5WBF" target="_blank" rel="noopener">Audible</a></li>
+            <li><a href="https://tunein.com/podcasts/Business--Economics-Podcasts/The-Signal-Room--Healthcare-AI-Strategy--Governance-p4740772/" target="_blank" rel="noopener">TuneIn</a></li>
+            <li><a href="https://pocketcasts.com/podcast/the-signal-room-healthcare-ai-strategy-governance/86c88d90-9c8e-013e-8071-0affdb99cfd5" target="_blank" rel="noopener">Pocket Casts</a></li>
+          </ul>
+        </div>
+        <div>
+        </div>
+        <div>
+          <h4>Topics</h4>
+          <ul class="footer-links">
+            <li><a href="/topics/healthcare-ai-strategy">Healthcare AI Strategy</a></li>
+            <li><a href="/topics/ai-ethics-governance">AI Ethics &amp; Governance</a></li>
+            <li><a href="/topics/healthcare-data-security">Data Quality &amp; Security</a></li>
+            <li><a href="/topics/clinical-ai-patient-care">Clinical AI &amp; Patient Care</a></li>
+          </ul>
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="https://hutchinsdatastrategy.com" target="_blank" rel="noopener">Hutchins Data Strategy Consultants</a></li>
+            <li><a href="https://chrisjhutchins.com/speaking/" target="_blank" rel="noopener">Book Chris to Speak</a></li>
+            <li><a href="https://www.linkedin.com/in/chutchins-healthcare" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://aihealthpulse.beehiiv.com" target="_blank" rel="noopener">AI Health Pulse</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <script>document.write(new Date().getFullYear())</script> The Signal Room. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="https://www.youtube.com/@SignalRoomPodcast" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31.4 31.4 0 000 12a31.4 31.4 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31.4 31.4 0 0024 12a31.4 31.4 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/chutchins-healthcare" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.1zM5.3 7.4a2.1 2.1 0 110-4.2 2.1 2.1 0 010 4.2zM7.1 20.4H3.5V9h3.6v11.4zM22.2 0H1.8C.8 0 .8.8 0 1.8v20.4c0 1 .8 1.8 1.8 1.8h20.4c1 0 1.8-.8 1.8-1.8V1.8c0-1-.8-1.8-1.8-1.8z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script>const nav=document.getElementById('navbar');window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>20)});document.getElementById('navToggle').addEventListener('click',()=>{document.getElementById('navLinks').classList.toggle('open')});</script>
+<script src="/js/book-links.js?v=20261101" defer></script>
+<script src="/js/engagement.js?v=20261219" defer></script>
+</body>
+</html>

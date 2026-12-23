@@ -181,6 +181,11 @@ TOPICS = {
     ],
 
     "healthcare-data-security": [
+        dict(slug="data-governance-for-ai-paula-reece",
+             thumbnail_url="https://i.ytimg.com/vi/KdhfGqqqoKk/maxresdefault.jpg",
+             card_title="Data Governance for AI: Why Garbage In Becomes Garbage at Scale",
+             card_desc="Paula Reece of DataOps by Paula, formerly at Takeda, explains why data governance and master data decide whether AI projects hold up.",
+             ep_label="Season 2, Episode 12"),
         dict(slug="health-data-interoperability-patient-records",
              thumbnail_url="https://i.ytimg.com/vi/L2FOqRIDte0/maxresdefault.jpg",
              card_title="Health Data Interoperability: The Patient Is Not the Integration Layer",
