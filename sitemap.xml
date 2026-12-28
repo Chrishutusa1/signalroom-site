@@ -778,6 +778,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://signalroompodcast.com/episodes/healthcare-ai-strategy-blaine-mathieu</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/t7Z99PQJkz4/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Healthcare AI Strategy: What If the Pilot Works but Nothing Changes?</video:title>
+      <video:description>Blaine Mathieu on why there is no such thing as an AI strategy, how a successful pilot can leave the work unchanged, and who should own the number.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/t7Z99PQJkz4</video:player_loc>
+      <video:duration>2948</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://signalroompodcast.com/episodes/healthcare-ai-vendor-contracts</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>

@@ -64,6 +64,11 @@ def build_ep_index():
 TOPICS = {
 
     "healthcare-ai-strategy": [
+        dict(slug="healthcare-ai-strategy-blaine-mathieu",
+             thumbnail_url="https://i.ytimg.com/vi/t7Z99PQJkz4/maxresdefault.jpg",
+             card_title="Healthcare AI Strategy: What If the Pilot Works but Nothing Changes?",
+             card_desc="Blaine Mathieu of The River Group on outcomes over AI strategy, pilots that leave the work unchanged, retrofit or reimagine, and governance built in.",
+             ep_label="Season 2, Episode 14"),
         dict(slug="psychology-of-ai-adoption-gleb-tsipursky",
              thumbnail_url="https://i.ytimg.com/vi/P4kQIOMUdd4/maxresdefault.jpg",
              card_title="AI in Healthcare: Why Do Clinicians Resist It?",
