@@ -1,6 +1,7 @@
 // LinkedIn profile links for Signal Room Podcast guests
 (function() {
     var linkedInUrls = {
+        'Blaine Mathieu': 'https://www.linkedin.com/in/bmathieu/',
         'Paula Reece': 'https://www.linkedin.com/in/paulasreece',
         'Dr. Gleb Tsipursky': 'https://www.linkedin.com/in/dr-gleb-tsipursky/',
         'Dr. Laura Purdy': 'https://www.linkedin.com/in/laura-purdy-md',
