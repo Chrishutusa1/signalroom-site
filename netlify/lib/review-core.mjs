@@ -36,6 +36,9 @@ const invitationPage=(episode,action,message='')=>response(
 const inviteEmails=invite=>Array.isArray(invite?.emails)?invite.emails:[invite?.email].filter(Boolean);
 const linkAudience=invite=>invite?.audience==='anyone-with-link';
 const liveInvite=(invite,episode,time)=>invite&&!invite.revoked&&invite.episode===episode&&(linkAudience(invite)&&invite.expires===null||Number.isFinite(invite.expires)&&invite.expires>time);
+// Stored pages edited with the wrong encoding show a middle dot as garbled text (once or twice encoded).
+const repairSeparators=page=>typeof page==='string'?page.replace(/\u00c3\u201a\u00c2\u00b7|\u00c2\u00b7/g,'\u00b7'):page;
+
 export function createReviewHandler({state,content,sendCode,readMedia,now=()=>Date.now()}){
  return async(request,context={})=>{
   const url=new URL(request.url),m=url.pathname.match(/^\/review\/([a-z0-9-]{1,80})(?:\/(.*))?$/);
@@ -144,7 +147,7 @@ export function createReviewHandler({state,content,sendCode,readMedia,now=()=>Da
   if(url.searchParams.has('download'))extra['Content-Disposition']=`attachment; filename="${path.split('/').pop().replace(/[^a-zA-Z0-9._-]/g,'_')}"`;
   if(request.method==='HEAD')return response(null,200,{...extra,'Content-Length':String(item.size)});
   if(path==='index.html'){
-    let body=addDownloadLibrary(await content.get(`${episode}/index.html`),episode,manifest);
+    let body=addDownloadLibrary(repairSeparators(await content.get(`${episode}/index.html`)),episode,manifest);
     if(publisherOwner)body=addPublisherNavigation(body);
     return html(body);
   }
