@@ -257,19 +257,19 @@
   <section class="section stats-section">
     <div class="container">
       <div class="stats-grid">
-        <!-- As of 2026-12-14: 82,600 YouTube views + 5,187 Buzzsprout downloads = 87,787. -->
+        <!-- As of 2026-12-31: 83,909 YouTube views (including Shorts) + 5,694 Buzzsprout downloads = 89,603. -->
         <div class="stat-item">
-          <div class="stat-number" id="reach-count">87.8K+</div>
+          <div class="stat-number" id="reach-count">89.6K+</div>
           <div class="stat-label">Total Views &amp; Plays</div>
-          <div class="stat-desc">Cumulative YouTube views and IAB-certified podcast downloads as of December 14, 2026</div>
+          <div class="stat-desc">Cumulative YouTube views, including Shorts, and IAB-certified podcast downloads as of December 31, 2026</div>
         </div>
         <div class="stat-item">
-          <div class="stat-number" id="download-count">5.2K+</div>
+          <div class="stat-number" id="download-count">5,694</div>
           <div class="stat-label">IAB-Certified Downloads</div>
-          <div class="stat-desc">Lifetime podcast downloads reported by Buzzsprout as of December 14, 2026</div>
+          <div class="stat-desc">Lifetime podcast downloads reported by Buzzsprout as of December 31, 2026</div>
         </div>
         <div class="stat-item">
-          <div class="stat-number" id="guest-count">73</div>
+          <div class="stat-number" id="guest-count">72</div>
           <div class="stat-label">Healthcare AI Leaders Interviewed</div>
           <div class="stat-desc">Founders, physicians, and chief medical, security, and data/AI officers from Fortune 500s and leading health systems</div>
         </div>
@@ -1308,25 +1308,6 @@
     document.getElementById('navToggle').addEventListener('click', () => {
       document.getElementById('navLinks').classList.toggle('open');
     });
-  </script>
-  <script>
-    // Auto-update episode count from page content
-    // Guest count is maintained manually (homepage cards show only recent episodes,
-    // so counting guests here would undercount). Updated via add-podcast-episode task.
-    (function(){
-      var cards = document.querySelectorAll('.episodes-grid .episode-card');
-      var epNums = [];
-      cards.forEach(function(c){
-        var ep = c.querySelector('.episode-card-ep');
-        if(ep){
-          var m = ep.textContent.match(/\d+/);
-          if(m) epNums.push(parseInt(m[0]));
-        }
-      });
-      var maxEp = epNums.length ? Math.max.apply(null, epNums) : 0;
-      var epEl = document.getElementById('episode-count');
-      if(epEl && maxEp > 0) epEl.textContent = maxEp;
-    })();
   </script>
   <script src="js/linkedin-links.js?v=20261201-lankri"></script>
 <script src="/js/book-links.js?v=20261101" defer></script>
