@@ -3,7 +3,8 @@ _update_stats.py — keep the homepage stat bar + guest counts in sync with the 
 
 Derives the numbers from the repo itself (no API keys, never stale relative to content):
   - Episode count   = episodes/*.html pages whose publication date has arrived
-  - Guest count     = unique guest names in guests.html (dedup; one card per episode)
+  - Guest count     = unique people in guests.html (repeat guests count once,
+                    "A &amp; B" cards count as two people)
 
 Rewrites the count tokens in index.html, guests.html, about.html, and
 be-a-guest.html. Idempotent.
@@ -19,8 +20,8 @@ ROOT = Path(__file__).parent
 
 # Update these together when platform dashboards are refreshed. The script writes
 # the same display values to every public proof block so pages cannot drift.
-TOTAL_REACH_DISPLAY = "83.4K+"
-IAB_DOWNLOADS_DISPLAY = "3.9K+"
+TOTAL_REACH_DISPLAY = "89.6K+"
+IAB_DOWNLOADS_DISPLAY = "5,694"
 
 now = datetime.now(timezone.utc)
 
@@ -45,7 +46,7 @@ ep_count = len(episode_pages)
 
 guests_html = (ROOT / "guests.html").read_text(encoding="utf-8")
 names = re.findall(r'class="guest-card-name">([^<]+)</h3>', guests_html)
-guest_count = len({n.strip() for n in names})
+guest_count = len({person.strip() for n in names for person in n.split("&amp;")})
 
 # --- index.html ---
 idx_path = ROOT / "index.html"

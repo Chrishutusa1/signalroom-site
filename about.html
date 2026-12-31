@@ -109,6 +109,11 @@
       document.head.appendChild(gaScript);
     }
   </script>
+  <style>
+    @media(max-width:600px){.host-card{grid-template-columns:minmax(0,1fr) !important}.host-card .about-photo{margin:0 auto}}
+    @media(max-width:760px){.about-stats{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:1.5rem}}
+    @media(max-width:420px){.about-stats{grid-template-columns:minmax(0,1fr) !important}}
+  </style>
 </head>
 <body>
 <a href="#main-content" class="skip-to-content">Skip to main content</a>
@@ -246,14 +251,14 @@
                 <div class="section-header">
                     <h2 style="color:#fff;">By the Numbers</h2>
                 </div>
-                <div class="stats-grid" style="grid-template-columns:repeat(3,1fr);max-width:880px;margin:2rem auto 0;">
+                <div class="stats-grid about-stats" style="grid-template-columns:repeat(3,1fr);max-width:880px;margin:2rem auto 0;">
                     <div class="stat-item">
-                        <div class="stat-number">87.8K+</div>
+                        <div class="stat-number">89.6K+</div>
                         <div class="stat-label">Views &amp; Plays</div>
-                        <div class="stat-desc">82,600 YouTube views plus 5,187 IAB-certified podcast downloads as of December 14, 2026.</div>
+                        <div class="stat-desc">83,909 YouTube views, including Shorts, plus 5,694 IAB-certified podcast downloads as of December 31, 2026.</div>
                     </div>
                     <div class="stat-item">
-                        <div class="stat-number">73</div>
+                        <div class="stat-number">72</div>
                         <div class="stat-label">Healthcare AI Leaders Interviewed</div>
                         <div class="stat-desc">Founders, clinicians, and AI governance leaders &mdash; weekly since November 2025, across 71 episodes.</div>
                     </div>
@@ -270,7 +275,7 @@
         <!-- Meet the Host (compact disambiguator card, moved below the podcast sections so the page leads with the show, not the host) -->
         <section class="section">
             <div class="container">
-                <div class="about-grid" style="grid-template-columns: 180px 1fr; max-width: 820px; margin: 0 auto; gap: 2rem;">
+                <div class="about-grid host-card" style="grid-template-columns: 180px 1fr; max-width: 820px; margin: 0 auto; gap: 2rem;">
                     <img src="assets/chris-headshot-navysuit.png" alt="Chris Hutchins, host of The Signal Room" class="about-photo" loading="lazy" width="400" height="500" style="max-width: 180px;">
                     <div class="about-content">
                         <span class="section-label">Meet the Host</span>
@@ -304,7 +309,7 @@
         <section class="section section-alt" id="sponsor" aria-labelledby="sponsor-title">
           <div class="container" style="max-width:760px;">
             <h2 id="sponsor-title">Sponsor The Signal Room</h2>
-            <p>Discuss sponsorship of The Signal Room with Chris Hutchins. Tell us about your organization, the audience you want to reach, and your campaign timing.</p>
+            <p>Discuss sponsorship of The Signal Room with Chris Hutchins. Tell us about your organization, the audience you want to reach, and your campaign timing. See <a href="/sponsor">sponsorship packages and pricing</a> before you write.</p>
             <form name="sponsor-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="sponsor-inquiry" style="display:grid;gap:1rem;margin-top:1.5rem;">
               <input type="hidden" name="form-name" value="sponsor-inquiry">
               <p hidden><label>Leave this blank <input name="bot-field"></label></p>

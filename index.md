@@ -74,25 +74,25 @@ WHO Ethics and Governance of AI for Health
 
 , and FDA Software as a Medical Device (SaMD) guidance
 
-83.4K+
+89.6K+
 
 Total Views & Plays
 
-Cumulative YouTube views and IAB-certified podcast downloads as of October 30, 2026
+Cumulative YouTube views, including Shorts, and IAB-certified podcast downloads as of December 31, 2026
 
-3.9K+
+5,694
 
 IAB-Certified Downloads
 
-Lifetime podcast downloads reported by Buzzsprout as of October 30, 2026
+Lifetime podcast downloads reported by Buzzsprout as of December 31, 2026
 
-57
+72
 
 Healthcare AI Leaders Interviewed
 
 Founders, physicians, and chief medical, security, and data/AI officers from Fortune 500s and leading health systems
 
-57
+71
 
 Episodes Published
 
@@ -204,7 +204,7 @@ Latest Episodes
 
 Interviews With Healthcare AI Practitioners
 
-Each episode covers one decision healthcare leaders face about AI. 57 episodes published to date. Guests include CMIOs, CISOs, chief data officers, AI governance leads, and emergency medicine physicians from US and UK organizations. Every voice brings direct operational experience.
+Each episode covers one decision healthcare leaders face about AI. 71 episodes published to date. Guests include CMIOs, CISOs, chief data officers, AI governance leads, and emergency medicine physicians from US and UK organizations. Every voice brings direct operational experience.
 
 AI in Hospitals
 
@@ -844,7 +844,7 @@ Agentic AI in the Healthcare Back Office
 
 Michael Johns of Lydonia Technologies on agentic AI in the healthcare back office: revenue cycle, least privileged access for agents, and shadow AI.
 
-57+
+70+
 
 Healthcare leaders and counting
 
