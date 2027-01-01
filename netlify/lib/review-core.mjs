@@ -1,5 +1,6 @@
 import {addDownloadLibrary, initReviewCopy, initReviewDownloads} from './review-downloads.mjs';
 import {isPublisherOwner,handlePublisherOwner,addPublisherNavigation} from './publisher-owner.mjs';
+import {passwordGate} from './review-password.mjs';
 const encoder = new TextEncoder();
 const escape = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const hash = async s => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', encoder.encode(s))), b=>b.toString(16).padStart(2,'0')).join('');
@@ -53,6 +54,8 @@ export function createReviewHandler({state,content,sendCode,readMedia,now=()=>Da
   const time=now();
   if(episode==='publisher'&&(action==='owner'||action.startsWith('owner/')))return handlePublisherOwner(request,{action,state,sendCode,hash,count,html,response,now:time,ip:context.ip});
   const publisherOwner=episode==='publisher'&&await isPublisherOwner(request,{state,hash,now:time});
+  const locked=await passwordGate(request,{episode,action,grant,state,hash,count,response,now:time,ip:context.ip});
+  if(locked)return locked;
   // Files still have to belong to the room's published manifest.
   const sharing=await state.get('settings/sharing',{type:'json'});
   const openReview=sharing?.audience==='anyone-with-link';
