@@ -1,5 +1,7 @@
 # Spec — Fix shorts→episode attribution in the shorts-generation routine
 
+> **Airtable is retired.** The shorts data now lives in the Neon table `youtube_shorts`. Airtable mentions below are historical.
+
 **Status:** proposed (2026-09-15). **Owner:** the claude.ai cloud "shorts-generation / add-podcast-episode" routine (NOT in this repo). **Why:** an audit on 2026-09-15 found ~84% of verifiable episode-clips were parented to the *wrong* episode, which the injector then rendered onto the wrong episode page. This spec makes the assignment deterministic.
 
 ## 1. The bug (root cause)

@@ -3,14 +3,13 @@
 | Workflow | Trigger | Purpose |
 |---|---|---|
 | `validate.yml` | push / PR | **CI publish gates** — meta≤155, title≤57, shorts alt, single `style.css?v=`, sitemap freshness, `_redirects` shape. Blocks merges that carry the recurring defect classes. |
-| `episode-ops.yml` | schedule + manual | **Scheduled episode-ops lane** — the cloud port of the local `episode-prep-check` / `episode-publish-verify` tasks. Read-only v1: checks upcoming-episode metadata in Airtable and verifies episodes are live/consistent on staging + prod. |
+| `episode-ops.yml` | schedule + manual | **Scheduled episode-ops lane** — the cloud port of the local `episode-prep-check` / `episode-publish-verify` tasks. Read-only v1: checks upcoming-episode metadata in Neon and verifies episodes are live/consistent on staging + prod. |
 
 ## `episode-ops.yml` — required secret
 
 Add under **Settings → Secrets and variables → Actions**:
 
-- **`AIRTABLE_TOKEN`** — Airtable personal access token with `data.records:read` on base
-  `app3hF8k8ZGXvf9XF` (Content Intelligence Hub). Without it the metadata step degrades to a
+- **`DATABASE_URL`** — Neon connection string (project `delicate-leaf-67982487`). Without it the metadata step degrades to a
   warning (the run stays green), so the workflow is safe to merge before the secret exists.
 
 ## What `episode-ops.yml` intentionally does **not** do
@@ -20,7 +19,7 @@ Add under **Settings → Secrets and variables → Actions**:
   **verifies** the deploy landed. The safety gate is the PR + `validate.yml` CI + staging
   preview *before* merge (`docs/CONTENT-OPS-PIPELINE.md` §8).
 - **No page build.** Building `episodes/<slug>.html` + wiring stays the agent + PR flow.
-- **No Airtable writes** in v1 (heartbeat-row logging is a documented TODO).
+- **No database writes** in v1 (heartbeat-row logging is a documented TODO).
 
 ## Why this exists
 

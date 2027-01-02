@@ -1,5 +1,7 @@
 # The Signal Room — Automation Inventory & Inbound Pipeline
 
+> **Airtable is retired (2027-01-01).** Where this document says Airtable, use Neon project `delicate-leaf-67982487`: `guest_application`, `podcast_episode`, `buzzsprout_episode_data`, `newsletter_edition`, `job_run`. The steps below are a historical record and have not been re-verified.
+
 Companion to `CONTENT-OPS-PIPELINE.md`. Documents the **existing automation** discovered in the
 Airtable *Content Intelligence Hub* base — the scheduled-task catalog, the inbound
 guest-opportunity engine, and a cloud-readiness assessment against the "run it all in the cloud"

@@ -216,7 +216,7 @@
     <p class="sync-help" id="sync-status-detail"></p>
     <p class="sync-help">
       With a key set, changes save to the shared
-      <a href="https://airtable.com/appgNkAc7lFFUi086" target="_blank" rel="noopener">Property Manager base in Airtable</a>
+      Property Manager tables in Neon
       and every device sees the same data (last write wins). The key is the
       <code>PROPERTIES_SYNC_KEY</code> value configured on the Netlify site.
       Leave it empty to keep data in this browser only.
@@ -277,7 +277,7 @@
             { id: uid(), name: "Stats updater", role: "Homepage episode/practitioner counters + Featured Guests", status: "active", lastRun: null },
             { id: uid(), name: "Topic card generator", role: "Rebuilds topic-page episode grids", status: "active", lastRun: null },
             { id: uid(), name: "IndexNow ping", role: "Notifies search engines after prod deploys", status: "idle", lastRun: null },
-            { id: uid(), name: "Airtable bridge", role: "Syncs Buzzsprout episode data into Airtable", status: "idle", lastRun: null }
+            { id: uid(), name: "Buzzsprout sync", role: "Syncs Buzzsprout episode data into Neon", status: "idle", lastRun: null }
           ]
         }
       ]
@@ -478,7 +478,7 @@
       '<button class="primary" id="agent-add">+ Add agent</button>' +
       '<span class="saved-note">' +
       (syncKey
-        ? "Shared via Airtable sync &middot; Export JSON for backups"
+        ? "Shared via Neon sync &middot; Export JSON for backups"
         : "Saved in this browser only &middot; set a sync key (Sync off button) to share across devices") +
       "</span>" +
       "</div></section>";
@@ -617,7 +617,7 @@
     render();
   });
 
-  // ---------- server sync (Netlify Function -> Airtable) ----------
+  // ---------- server sync (Netlify Function -> Neon) ----------
   //
   // Whole-document, last-write-wins sync against /api/properties-data.
   // localStorage stays the offline cache; a "dirty" flag marks unpushed
@@ -726,7 +726,7 @@
     return true;
   }
 
-  // The server refused our push because another device (or Airtable itself)
+  // The server refused our push because another device (or a direct database edit)
   // wrote since we last pulled: take the server's version, tell the user.
   function handleConflict() {
     return api("GET")
@@ -771,7 +771,7 @@
       });
   }
 
-  // Pick up other devices' (or Airtable-side) changes when returning to the tab.
+  // Pick up other devices' (or direct database) changes when returning to the tab.
   function refreshFromServer() {
     api("GET")
       .then(function (res) { return res.ok ? res.json() : null; })

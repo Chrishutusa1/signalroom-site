@@ -57,7 +57,7 @@ python _check_external_redirects.py --host https://deploy-preview-N--signalroom.
 # After a merge to main reaches prod: ping IndexNow for new/changed URLs
 python signalroom-publish-normalize.py --indexnow --url https://signalroompodcast.com/episodes/<slug> --apply
 
-# Airtable sync from Buzzsprout (secrets in C:\Users\PC\Desktop\HDSC\SignalRoom\.env)
+# Neon sync from Buzzsprout (old filename, no Airtable calls; secrets in C:\Users\PC\Desktop\HDSC\SignalRoom\.env)
 python signalroom-airtable-bridge.py            # dry-run
 python signalroom-airtable-bridge.py --apply
 ```
@@ -102,9 +102,9 @@ Episode watch-page layout: place the full-episode player in a labeled `#watch-fu
 
 ## Property Manager app (internal tool)
 
-- `app/properties/index.html` (noindex; deliberately NOT in sitemap.xml or `_redirects` — the new-page checklist does not apply to it) + `netlify/functions/properties-data.mjs` (Functions v2, served at `/api/properties-data`). The function is **zero-dependency by design** (plain `fetch` against the Airtable REST API) — the repo still has no package.json; keep it that way.
-- Storage: Airtable base `appgNkAc7lFFUi086` ("Property Manager": Properties / Agents / Meta tables). Rows may be edited directly in Airtable; the app picks them up on next load.
-- Env vars on BOTH Netlify sites (prod 98c71b47, staging 75176784): `PROPERTIES_SYNC_KEY` (shared secret the app sends as `X-Sync-Key`; set 2026-07-16) and `AIRTABLE_TOKEN` (PAT scoped to that base, `data.records:read`+`write`). If either is missing the endpoint returns 503 and the app runs local-only.
+- `app/properties/index.html` (noindex; deliberately NOT in sitemap.xml or `_redirects` — the new-page checklist does not apply to it) + `netlify/functions/properties-data.mjs` (Functions v2, served at `/api/properties-data`). The function uses the `@neondatabase/serverless` driver.
+- Storage: Neon tables `property_app`, `agent_app` and `app_kv` (project `delicate-leaf-67982487`). Migrated off Airtable 2026-11-15.
+- Env vars on BOTH Netlify sites (prod 98c71b47, staging 75176784): `PROPERTIES_SYNC_KEY` (shared secret the app sends as `X-Sync-Key`; set 2026-07-16) and `DATABASE_URL`. If either is missing the endpoint returns 503 and the app runs local-only.
 
 ## Never change without care
 
