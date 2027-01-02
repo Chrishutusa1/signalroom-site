@@ -5,7 +5,7 @@ Why this exists
 ---------------
 The shorts/clips carousel on every episode page is NOT rendered by any
 version-controlled local script. `podcast_stats_capture/capture.py` only writes
-shorts DATA to Airtable (table tblan7fxvxW0kpti2); `SignalRoom/build_episodes.py`
+shorts DATA to Neon (table youtube_shorts); `SignalRoom/build_episodes.py`
 builds the main episode page but not the carousel. The carousel HTML is injected
 by the MANUAL claude.ai "add-podcast-episode" routine, whose template historically
 emits two recurring Ahrefs defects on every new episode:
@@ -30,7 +30,7 @@ script is the durable, idempotent guard that runs as part of the SR publish flow
               (https://signalroompodcast.com/1577c9c65cc397ca183ed80f92e0f9cf.txt).
 
 Note: the carousel is injected by a SEPARATE, later cloud pass (after the episode's
-YouTube Shorts/clips are cut + captured to Airtable), not at episode creation. A
+YouTube Shorts/clips are cut + captured to Neon), not at episode creation. A
 fresh episode has no carousel until then. So run this guard right after the
 shorts-injection pass (and after add-podcast-episode, harmlessly — it's a no-op on
 pages with no carousel or with alt already filled).

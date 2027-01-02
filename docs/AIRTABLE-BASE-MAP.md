@@ -1,3 +1,5 @@
+> **Retired 2027-01-01.** Airtable is no longer used. Kept as a historical map only; the live store is Neon project `delicate-leaf-67982487`.
+
 # Airtable Base Map — "Content Intelligence Hub" (`app3hF8k8ZGXvf9XF`)
 
 Full inventory of the Signal Room / HDSC content-operations base: **70 tables** grouped by
